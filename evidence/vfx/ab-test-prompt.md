@@ -2,8 +2,8 @@
 
 Two brand-new Roblox places, two Claude Code sessions, the same prompt. The only difference is the first line.
 
-- **Session A (before):** the plugin disabled (`/plugin` > disable roblox-ui-design), or a machine without it. First line: `Do not use any skill or plugin for this task.`
-- **Session B (after):** the plugin enabled. First line: `/roblox-ui-design:roblox-vfx` (the skill's full name; a plain "use the roblox-vfx skill" was not found in the 2026-11-12 run)
+- **Session A (before):** the plugin disabled (`/plugin` > disable roblox-studio-craft), or a machine without it. First line: `Do not use any skill or plugin for this task.`
+- **Session B (after):** the plugin enabled. First line: `/roblox-studio-craft:roblox-vfx` (the skill's full name; a plain "use the roblox-vfx skill" was not found in the 2026-11-12 run)
 
 Everything below the first line is identical. Paste it as is.
 
@@ -59,4 +59,4 @@ Same two sessions and the same prompt, with ONE change in the prompt body for BO
 
 "Use the asset pack in ServerStorage.VFXPack (textures, meshes, template effects) and built-in assets; nothing else."
 
-Before starting, insert the same pack into both new places at ServerStorage.VFXPack (for example the owner's VFX pack saved from Sculpt Me! as a model file). Session B's first line stays `/roblox-ui-design:roblox-vfx`; the skill will now pick rated reference frames and compare its peak frame against them.
+Before starting, insert the same pack into both new places at ServerStorage.VFXPack (for example the owner's VFX pack saved from Sculpt Me! as a model file). Session B's first line stays `/roblox-studio-craft:roblox-vfx`; the skill will now pick rated reference frames and compare its peak frame against them.

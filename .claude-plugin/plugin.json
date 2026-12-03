@@ -1,5 +1,5 @@
 {
-  "name": "roblox-ui-design",
-  "version": "0.5.1",
-  "description": "Roblox UI (mockup to professional, on-identity layout, look and motion) and Roblox VFX (frequent vs cinematic tiers, identity at a glance): owner-ruled rules, Roblox recipes, light check by default."
+  "name": "roblox-studio-craft",
+  "version": "0.6.0",
+  "description": "Roblox Studio craft skills: UI (mockup to professional, on-identity layout, look and motion) and VFX (frequent vs cinematic tiers). Animation and models are placeholders for now."
 }

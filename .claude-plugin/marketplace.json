@@ -1,13 +1,13 @@
 {
-  "name": "roblox-ui-design",
+  "name": "roblox-studio-craft",
   "owner": {
     "name": "Neero5"
   },
   "plugins": [
     {
-      "name": "roblox-ui-design",
+      "name": "roblox-studio-craft",
       "source": "./",
-      "description": "Professional Roblox UI from a mockup, and Roblox VFX by frequency tier: identity-first rules, Roblox recipes, light check by default."
+      "description": "Roblox Studio craft skills: UI (mockup to professional, on-identity layout, look and motion) and VFX (frequent vs cinematic tiers). Animation and models are placeholders for now."
     }
   ]
 }

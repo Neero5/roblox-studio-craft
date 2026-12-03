@@ -1,9 +1,9 @@
 # Prompt: improve every effect in one category
 
-Paste into a session in the game's repo (Studio open if the work needs it). Fill in the brackets; delete lines you do not need. For UI motion or UI pop-ups use `/roblox-ui-design:roblox-ui-design` instead (same shape).
+Paste into a session in the game's repo (Studio open if the work needs it). Fill in the brackets; delete lines you do not need. For UI motion or UI pop-ups use `/roblox-studio-craft:roblox-ui-design` instead (same shape).
 
 ```
-/roblox-ui-design:roblox-vfx
+/roblox-studio-craft:roblox-vfx
 
 Improve the [CATEGORY, e.g. win effects] of this game.
 

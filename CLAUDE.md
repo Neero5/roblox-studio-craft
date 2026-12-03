@@ -1,6 +1,6 @@
-# roloblox-ui-design: working rules
+# roblox-studio-craft: working rules
 
-This repo is a Claude Code plugin (skills for Roblox UI motion; VFX and animation later). It is for Roblox games in general: nothing game-specific goes in `skills/` except as a clearly labelled example.
+This repo is a Claude Code plugin (skills for Roblox UI and VFX; animation and models are placeholders). It is for Roblox games in general: nothing game-specific goes in `skills/` except as a clearly labelled example.
 
 - **The owner's taste decides.** Claude proposes rules, ratings and verdicts; the owner adopts, changes or refuses. Record every verdict in `evidence/<area>/` (the owner's words quoted, never an invented reason). A rule enters `skills/` only once adopted.
 - **Videos never enter git** (`.gitignore`). Commit only the few frame sheets a teardown cites, as jpg, under `evidence/<area>/media/`.
