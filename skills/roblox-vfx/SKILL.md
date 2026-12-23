@@ -76,3 +76,5 @@ Two to six lines: what changed, the brief (Mode A), what the check found, anythi
 | `references/roblox-vfx-recipes.md` | Writing or changing effect code or emitter properties. |
 | `references/studio-testing.md` | Before any Studio playtest, capture, recording or texture upload. |
 | `../roblox-ui-design/references/core-rules.md` | I1 to I4 or E1 in full. |
+| `../roblox-sfx/SKILL.md` | The owner wants sound for the effect: pass on the phase table. |
+| `../roblox-game-feel/SKILL.md` | The effect is good but the action still feels weak or late. |

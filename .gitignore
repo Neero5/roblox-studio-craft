@@ -4,3 +4,11 @@
 *.webm
 *.mkv
 .DS_Store
+
+# Sound libraries and renders never go in git
+*.wav
+*.ogg
+*.mp3
+*.flac
+library*.json
+__pycache__/

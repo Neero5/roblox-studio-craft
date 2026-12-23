@@ -1,0 +1,18 @@
+# Sound and game feel: verdicts
+
+## Proposed (Claude, 2026-12-23, awaiting the owner's ruling)
+- **S1 to S10** (`skills/roblox-sfx/references/sound-craft.md`): from general sound design practice. No clip of the owner's has been torn down for sound yet.
+- **J1 to J8** (`skills/roblox-game-feel/SKILL.md`): from general game feel practice; the hit pause comparison has a source, the starting numbers are guesses.
+
+They are in the skills as defaults because the owner asked for working skills the same day, and each file says that nobody has ruled on them.
+
+## Rulings
+None yet.
+
+## First use (Liminal Loot, 2026-12-23): the 15 most missed sounds
+45 sounds, 311 layers, almost all CC0 recordings. The owner's interview answers: clear contrast between lobby and underground; uneasy and alone; monsters as "mascot gone wrong"; never generic mobile-game pings, a casino, or loud jump scares. Picks: not made yet.
+
+Learned while building, before anybody listened:
+- **Check the balance of every part, not only the whole.** The ticks of one sound were 48 dB under its last hit and nothing in the totals showed it.
+- **Home recordings start late.** Room noise before the sound hides from a -55 dB trim: raise `floor`, or take one `hit`.
+- **A layer cut short needs a real fade.** Now automatic for `dur`.

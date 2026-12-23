@@ -27,3 +27,12 @@ type: ui-profile
 **Auras and transformations:** <e.g. power-fantasy game: visible to everyone, always active, may be large; or: kept near the character's size>
 **External VFX tools:** <path to a local clone of SyphoDev's roblox-ai-skills, if installed; or "none">
 **Reduced Motion for VFX:** <e.g. no shake, no inversion, loops stopped, bursts kept>
+
+## Sound and game feel (read by the roblox-sfx and roblox-game-feel skills; delete if not needed)
+**Sound world:** <materials and character in a few words, e.g. "toy plastic and rubber in an empty office, slightly worn tape">
+**Never sounds like:** <e.g. casino slot machine, orchestral trailer, gore>
+**Loudness ladder:** <default: interface quietest, then small, medium, big, one rare moment on top; or your own>
+**Sound code and table:** <path to the sound module and the list of ids; Sound objects or the newer audio objects>
+**Picked sounds (frozen):** <path to the list the owner chose by ear>
+**Source folders and licences:** <local sound libraries, each with its licence; never inside a public repo>
+**Weight of the world:** <e.g. heavy and slow; snappy and toy-like>, **hit pause:** <none | heavy hits only | every hit>

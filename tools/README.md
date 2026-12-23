@@ -10,3 +10,25 @@ Writes `sheet_*.png` (labelled contact sheets), `motion.png` (picture change per
 3. Zoom: `--start/--end` around one moment with `--every 0.0334` (each frame at 30 fps). Labels show the time in the original clip.
 
 Outputs go to a scratch folder, not the repo.
+
+# sfx.py
+
+Layers sounds and measures them. Needs ffmpeg, Python 3.9+, numpy, Pillow. Never downloads anything.
+
+```
+python -I tools/sfx.py index   <folder> -o library.json --licence "CC0"     read and measure a sound library once
+python -I tools/sfx.py find    library.json "metal door" --max 2 --top 12   search it by words, length, hits
+python -I tools/sfx.py render  recipe.json -o out --ogg                     build the sounds, write report.json
+python -I tools/sfx.py measure out/*.wav -o pictures                        numbers, warnings, spectrograms
+python -I tools/sfx.py mux     clip.mp4 out/slam.wav -o with-sound.mp4      put a sound on a clip
+python -I tools/sfx.py page    options.json -o picker.html                  a page to pick by ear
+```
+
+**Recipe:** `{"base": "folder of the sources", "credits": [...], "sounds": {"id": SOUND}}`
+- SOUND: `layers`, `size` (ui, small, medium, big, moment, loop) or `lufs`; optional `lp` and `drive` over the whole sound, `clip` true (made for a whole clip, so silence at the start is meant), `length`, `low_cut`, `room` {seconds, mix, bright}, `loop` with `loop_fade`, `variants` with `vary` {pitch, gain}.
+- LAYER: `src` (a path, or a list that variants rotate through) or `synth`; `at` seconds, `align` "peak" to put its loudest point there, `gain` dB, `pitch` semitones, `trim` [from, to], `floor` dB (raise it to about -32 for takes with room noise before the sound), `hit` n (only the nth hit of a take with several), `dur`, `fade` [in, out], `decay`, `hp`, `lp`, `eq` [[hz, dB, octaves]], `drive`, `reverse`, `pan` -1 to 1, `mono`, `repeat` [offsets].
+- `synth` kinds: `thump` (from, to, drop), `tone` (from, to, harmonics, decay), `bell` (hz, partials), `whoosh` (from, to, octaves, peak), `noise` (from, to, decay), `crackle` (rate, decay). All take `dur`.
+
+**Report:** loudness is the loudest 400 ms (ITU-R BS.1770 filter; checked against pyloudnorm on 40 recordings, within 0.05 dB). `low` to `air` are shares of the energy. FAIL and WARN must be fixed or explained; NOTE is for judgement.
+
+**Picker:** `{"title", "lead", "groups": [{"id", "title", "note", "options": [{"file", "text", "loop"}]}]}`. One self-contained page; the owner copies the picks as text.
