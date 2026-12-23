@@ -36,7 +36,11 @@ PEAK_CEILING = -1.0
 
 def load(path, start=None, end=None):
     """Any audio file -> float array (n, 2) at SR."""
-    cmd = ["ffmpeg", "-v", "error", "-i", path, "-vn", "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"]
+    ch = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=channels", "-of", "csv=p=0", path],
+                        stdout=subprocess.PIPE).stdout.strip()
+    # One channel is copied to both ears. ffmpeg's own upmix would take 3 dB off.
+    spread = ["-af", "pan=stereo|c0=c0|c1=c0"] if ch == b"1" else ["-ac", "2"]
+    cmd = ["ffmpeg", "-v", "error", "-i", path, "-vn"] + spread + ["-ar", str(SR), "-f", "f32le", "-"]
     p = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
     if p.returncode:
         raise SystemExit("cannot read %s: %s" % (path, p.stderr.decode("utf8", "replace").strip()[:200]))
@@ -46,13 +50,15 @@ def load(path, start=None, end=None):
     return x[a:b].copy()
 
 
-def save(path, x):
+def save(path, x, mono=False):
     """16-bit WAV with a little dither."""
+    if mono:
+        x = x.mean(axis=1, keepdims=True)
     rng = np.random.default_rng(1)
     d = (rng.random(x.shape) - rng.random(x.shape)) / 32768.0
     y = np.clip(x + d * (np.abs(x) > 0), -1, 1 - 1 / 32768)
     with wave.open(path, "wb") as w:
-        w.setnchannels(2)
+        w.setnchannels(x.shape[1])
         w.setsampwidth(2)
         w.setframerate(SR)
         w.writeframes((y * 32767).astype("<i2").tobytes())
@@ -342,6 +348,8 @@ def render_sound(sid, S, base, variant=0):
     if S.get("room"):
         mix = room(mix, S["room"].get("seconds", .3), S["room"].get("mix", .15), S["room"].get("bright", 6000))
     mix = highpass(mix, S.get("low_cut", 30))
+    if S.get("mono"):
+        mix = np.repeat(mix.mean(axis=1, keepdims=True), 2, axis=1)
     if S.get("lp"):
         mix = lowpass(mix, S["lp"])
     if S.get("drive"):
@@ -540,7 +548,7 @@ def cmd_render(a):
             name = sid if S.get("variants", 1) == 1 else "%s_%d" % (sid, v + 1)
             x, short_by = render_sound(sid, S, base, v)
             p = os.path.join(a.out, name + ".wav")
-            save(p, x)
+            save(p, x, S.get("mono"))
             if a.ogg:
                 encode(p, p[:-4] + ".ogg")
             F = features(x)
