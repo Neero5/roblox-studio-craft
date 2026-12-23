@@ -618,9 +618,13 @@ def cmd_page(a):
             cards = []
             for i, o in enumerate(g["options"]):
                 p = o["file"] if os.path.isabs(o["file"]) else os.path.join(base, o["file"])
-                mp3 = os.path.join(tmp, "x.mp3")
-                encode(p, mp3)
-                audio.append("data:audio/mpeg;base64," + base64.b64encode(open(mp3, "rb").read()).decode())
+                if o.get("loop"):          # mp3 pads both ends, which would put a gap in every loop
+                    play, kind = os.path.join(tmp, "x.wav"), "wav"
+                    save(play, load(p))
+                else:
+                    play, kind = os.path.join(tmp, "x.mp3"), "mpeg"
+                    encode(p, play)
+                audio.append("data:audio/%s;base64," % kind + base64.b64encode(open(play, "rb").read()).decode())
                 letter = "ABCDEFGH"[i]
                 sec = len(load(p)) / SR
                 cards.append('<div class="c"><button class="p" data-k="%d"%s><b aria-hidden="true">&#9654;</b><span>%s</span></button><div class="m"><label><input type="radio" name="%s" value="%s">Pick %s</label><span>%.1f s%s</span></div></div>' % (
