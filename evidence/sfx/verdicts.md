@@ -80,3 +80,13 @@ It is a second opinion, not a verdict. The owner has not picked from this set ye
 
 - Built as a picker in code: never the same file twice running, and each pitch at least a quarter of the range away from the last. Ranges: 0.6 to 0.9 semitones for clicks, pickups, steps and hits; 0.2 to 0.25 for sounds that are notes, so they stay in tune; 0 for long musical endings.
 - The amount is a guess until he has used the slider page.
+
+- **Pitch change amount: 1** (the owner, after the slider page). The ranges above stand.
+
+## Floor ambience (the owner, 2026-12-23)
+
+"for the floors maybe a silent, eerie ambience sound would suffice, or for example, the yellow office, that obviously is insipired by the backrooms level 0 can simply have that lights flickering and humming sound"
+
+- Eight loops made, two per area, not picked yet. Built from waves that fit the loop a whole number of times and from circular noise, so there is no seam.
+- Checks that mattered: mix to one channel (a hum tuned slightly apart left and right cancels itself out on a phone), take away everything under 300 Hz, and play a monster's steps on top.
+- Rare sounds belong to a place in the world (the broken lamp), not in the loop.
