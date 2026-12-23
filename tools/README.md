@@ -25,7 +25,7 @@ python -I tools/sfx.py page    options.json -o picker.html                  a pa
 ```
 
 **Recipe:** `{"base": "folder of the sources", "credits": [...], "sounds": {"id": SOUND}}`
-- SOUND: `layers`, `size` (ui, small, medium, big, moment, loop) or `lufs`; optional `lp` and `drive` over the whole sound, `mono` true (one channel, for sounds placed in the world), `clip` true (made for a whole clip, so silence at the start is meant), `length`, `low_cut`, `room` {seconds, mix, bright}, `loop` with `loop_fade`, `variants` with `vary` {pitch, gain}.
+- SOUND: `layers`, `size` (ui, small, medium, big, moment, loop) or `lufs`; optional `lp` and `drive` over the whole sound, `crush` [sample rate, bits] for a cheap old-game sound, `mono` true (one channel, for sounds placed in the world), `clip` true (made for a whole clip, so silence at the start is meant), `length`, `low_cut`, `room` {seconds, mix, bright}, `loop` with `loop_fade`, `variants` with `vary` {pitch, gain}.
 - LAYER: `src` (a path, or a list that variants rotate through) or `synth`; `at` seconds, `align` "peak" to put its loudest point there, `gain` dB, `pitch` semitones, `trim` [from, to], `floor` dB (raise it to about -32 for takes with room noise before the sound), `hit` n (only the nth hit of a take with several), `dur`, `fade` [in, out], `decay`, `hp`, `lp`, `eq` [[hz, dB, octaves]], `drive`, `reverse`, `pan` -1 to 1, `mono`, `repeat` [offsets].
 - `synth` kinds: `thump` (from, to, drop), `tone` (from, to, harmonics, decay), `bell` (hz, partials), `whoosh` (from, to, octaves, peak), `noise` (from, to, decay), `crackle` (rate, decay). All take `dur`.
 

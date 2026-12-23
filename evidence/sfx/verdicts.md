@@ -17,3 +17,13 @@ Learned while building, before anybody listened:
 - **Home recordings start late.** Room noise before the sound hides from a -55 dB trim: raise `floor`, or take one `hit`.
 - **A layer cut short needs a real fade.** Now automatic for `dur`.
 - **Compare the cut pieces with the picked demo.** That showed the reader took 3 dB off every mono file (ffmpeg's upmix); fixed.
+
+## The picks above are on hold (the owner, 2026-12-23, after picking)
+
+"B was ok but the little flute sound pop doesn't fit at all. Like most sounds we have here are a bit too realistic which don't quite fit for our game to be honest, like we need more "roblox" like sfxs"
+
+- Read as: B is the card pack (the one left open), and the flute is the slide whistle in it.
+- The best of three is not the same as right. All three were layered recordings, so he could only pick the least wrong. **Settle the style first, on a few moments in clearly different styles, before making a full set.**
+- "Real material first" is wrong for this game. How far a sound may be from the real thing belongs in the interview.
+- Next: six moments in three styles (old Roblox, simulator pop, toy box). Not picked yet.
+

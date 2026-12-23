@@ -208,6 +208,16 @@ def fade(x, fin, fout):
     return x
 
 
+def crush(x, hz, bits=8):
+    """Cheap old game sample: hold each value at a low rate, with few steps."""
+    k = max(1, int(round(SR / float(hz))))
+    x = lowpass(x, hz * 0.45, 4)
+    y = np.repeat(x[::k], k, axis=0)[:len(x)]
+    top = max(float(np.abs(y).max()), 1e-9)
+    q = 2 ** (bits - 1)
+    return np.round(y / top * q) / q * top
+
+
 def room(x, seconds, mix, bright=6000, seed=7):
     """A small space: early reflections plus a decaying noise tail."""
     rng = np.random.default_rng(seed)
@@ -350,6 +360,8 @@ def render_sound(sid, S, base, variant=0):
     mix = highpass(mix, S.get("low_cut", 30))
     if S.get("mono"):
         mix = np.repeat(mix.mean(axis=1, keepdims=True), 2, axis=1)
+    if S.get("crush"):
+        mix = crush(mix, *S["crush"])
     if S.get("lp"):
         mix = lowpass(mix, S["lp"])
     if S.get("drive"):
