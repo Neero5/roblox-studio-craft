@@ -1,6 +1,6 @@
 # roblox-studio-craft
 
-A Claude Code plugin that turns a simple Roblox UI mockup (plus a prompt, and references when useful) into a **professional, on-identity UI: layout, look and motion**, for any Roblox game, instead of generic "AI slop", and builds **professional Roblox VFX** (abilities, hits, auras, reveals, cutscenes) sized and timed for how often they play. It also designs **sound effects** in layers and lets you pick them by ear, and tunes **game feel**: animation, effects, sound and camera on one timeline. Animation and model skills are empty placeholders for now.
+A Claude Code plugin that turns a simple Roblox UI mockup (plus a prompt, and references when useful) into a **professional, on-identity UI: layout, look and motion**, for any Roblox game, instead of generic "AI slop", and builds **professional Roblox VFX** (abilities, hits, auras, reveals, cutscenes) sized and timed for how often they play. It also designs **sound effects** in the style of games you name, in layers, and lets you pick them by ear, and tunes **game feel**: animation, effects, sound and camera on one timeline. Animation and model skills are empty placeholders for now.
 
 It is built from real reference clips: each clip is turned into frames and measurements (`tools/extract.py`), torn down into a note (`evidence/`), and the rules distilled from them are ruled on by the owner before they enter a skill.
 
@@ -27,7 +27,7 @@ Copy `templates/project-profile.md` into the game's repo (for example `docs/ui-p
 ## Layout
 - `skills/roblox-ui-design/` the skill: `SKILL.md` (mockup to UI, build, audit) + `references/` (layout craft, core rules, genre profiles, Roblox recipes, the opt-in full review loop)
 - `skills/roblox-vfx/` the VFX skill: `SKILL.md` (design, build, audit an effect) + `references/` (rules X1 to X6, frequent and rare tiers, Roblox VFX recipes)
-- `skills/roblox-sfx/` sound effects: one moment, a whole set, or an audit; rules S1 to S10 (proposed, not ruled on yet)
+- `skills/roblox-sfx/` sound effects: one moment, a whole set, or an audit; style first (measured from games that sound right), rules S1 to S10 (S4 and the pitch change ruled on by the owner, the rest proposed)
 - `skills/roblox-game-feel/` one timeline per action; rules J1 to J8 (proposed, not ruled on yet)
 - `skills/roblox-animation/`, `skills/roblox-models/` empty placeholders
 - `evidence/<area>/` teardown notes per clip, key frame sheets in `media/`, the owner's verdicts

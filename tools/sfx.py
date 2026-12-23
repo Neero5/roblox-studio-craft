@@ -17,6 +17,7 @@ import html
 import json
 import math
 import os
+import random
 import re
 import subprocess
 import sys
@@ -634,9 +635,14 @@ def cmd_page(a):
     E = html.escape
     audio, body = [], []
     with tempfile.TemporaryDirectory() as tmp:
+        order = {}
         for g in O["groups"]:
             cards = []
-            for i, o in enumerate(g["options"]):
+            options = list(g["options"])
+            if not (a.keep_order or g.get("keep_order")):    # the first box gets picked more often
+                random.Random("%s %s" % (O.get("title", ""), g["id"])).shuffle(options)
+            order[g["id"]] = {"ABCDEFGH"[i]: o["file"] for i, o in enumerate(options)}
+            for i, o in enumerate(options):
                 p = o["file"] if os.path.isabs(o["file"]) else os.path.join(base, o["file"])
                 if o.get("loop"):          # mp3 pads both ends, which would put a gap in every loop
                     play, kind = os.path.join(tmp, "x.wav"), "wav"
@@ -654,6 +660,8 @@ def cmd_page(a):
     out = PAGE % {"title": E(O["title"]), "lead": E(O["lead"]), "body": "".join(body), "audio": json.dumps(audio), "key": json.dumps("sfx-" + O["title"])}
     with open(a.out, "w", encoding="utf8") as h:
         h.write(out)
+    with open(os.path.splitext(a.out)[0] + ".order.json", "w", encoding="utf8") as f:
+        json.dump(order, f, indent=1)     # which file each letter was
     print("wrote %s, %d sounds, %.1f MB" % (a.out, len(audio), len(out) / 1e6))
 
 
@@ -667,7 +675,7 @@ def main():
     p = sp.add_parser("render"); p.add_argument("recipe"); p.add_argument("-o", "--out", required=True); p.add_argument("--only"); p.add_argument("--ogg", action="store_true"); p.set_defaults(fn=cmd_render)
     p = sp.add_parser("measure"); p.add_argument("files", nargs="+"); p.add_argument("-o", "--out"); p.set_defaults(fn=cmd_measure)
     p = sp.add_parser("mux"); p.add_argument("clip"); p.add_argument("sound"); p.add_argument("-o", "--out", required=True); p.add_argument("--keep-original", type=float); p.set_defaults(fn=cmd_mux)
-    p = sp.add_parser("page"); p.add_argument("options"); p.add_argument("-o", "--out", required=True); p.set_defaults(fn=cmd_page)
+    p = sp.add_parser("page"); p.add_argument("options"); p.add_argument("-o", "--out", required=True); p.add_argument("--keep-order", action="store_true"); p.set_defaults(fn=cmd_page)
     a = ap.parse_args()
     a.fn(a)
 

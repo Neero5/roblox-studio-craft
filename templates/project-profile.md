@@ -30,6 +30,8 @@ type: ui-profile
 
 ## Sound and game feel (read by the roblox-sfx and roblox-game-feel skills; delete if not needed)
 **Sound world:** <materials and character in a few words, e.g. "toy plastic and rubber in an empty office, slightly worn tape">
+**Sounds right:** <a game whose sounds fit, and where a recording of it is>
+**How real:** <like the real thing | exaggerated but physical | pure cartoon>
 **Never sounds like:** <e.g. casino slot machine, orchestral trailer, gore>
 **Loudness ladder:** <default: interface quietest, then small, medium, big, one rare moment on top; or your own>
 **Sound code and table:** <path to the sound module and the list of ids; Sound objects or the newer audio objects>

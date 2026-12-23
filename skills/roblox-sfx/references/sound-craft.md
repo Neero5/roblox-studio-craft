@@ -1,6 +1,6 @@
 # Sound craft
 
-**Status: S1 to S10 and every number here were proposed by Claude on 2026-12-23 from general sound design practice. None comes from a measured reference of the owner's yet, and nobody has ruled on them.** Verdicts go in `evidence/sfx/verdicts.md`.
+**Status:** proposed by Claude on 2026-12-23 from general sound design practice, except S4 and the pitch change in S5, which are the owner's rulings of the same day. Verdicts: `evidence/sfx/verdicts.md`.
 
 ## The layers
 
@@ -20,12 +20,12 @@ A click needs attack and a little body. A hit needs attack, body, weight. Only a
 - **S1 Every sound has a job.** Name it in one word: confirm, warn, reward, place, mood. If two sounds confirm the same press, one goes.
 - **S2 Attack, body, tail.** Mute each layer in turn: if the sound does not change in the measurements or the ear, delete it.
 - **S3 Land on the frame.** Contact sounds peak within 30 ms of the contact frame. A press answers in the same frame. Trim silence off the front of every file; 100 ms of it feels like lag.
-- **S4 The real material first.** Look for a recording of the thing, then of the same material, then of a bigger or smaller one shifted in pitch (down 3 to 7 semitones is heavier, up is smaller). Synthesis fills what recordings lack: weight, air, rises, machines.
+- **S4 As real as the game looks** (the owner: "a bit too realistic which don't quite fit for our game"). Decide with him how far a sound may be from the real thing before building. In a cartoon or stud game, draw the shape first and add at most one recorded layer for texture. In a realistic game, look for a recording of the thing, then of the same material, then of a bigger or smaller one shifted in pitch (down 3 to 7 semitones is heavier, up is smaller). Synthesis fills what recordings lack: weight, air, rises, machines.
 - **S5 Budget by frequency.**
 
 | How often | Length | Size | Variants |
 |---|---|---|---|
-| all the time (clicks, steps, pickups) | 0.05 to 0.4 s | `ui`, `small` | 3 to 5, pitch +-0.6 semitones |
+| all the time (clicks, steps, pickups) | 0.05 to 0.4 s | `ui`, `small` | 3 to 5, pitch +-0.6 to 0.9 semitones |
 | many times a round (hits, doors, skills) | 0.2 to 1 s | `medium` | 3 |
 | a few times a round | 0.5 to 2.5 s | `big` | 1 to 2 |
 | rare (boss, reveal, win) | up to its whole length | `moment` | 1 |
@@ -47,6 +47,8 @@ A click needs attack and a little body. A hit needs attack, body, weight. Only a
 - **Pickup:** cloth or hand grab + the object's own rattle + a soft thump scaled to weight.
 - **Refusal:** two dull low knocks, no melody, never a loud buzzer.
 - **Heavy door or shutter:** rattle that speeds up + slam (metal body, thump) + ring in the room.
+- **Heavy hit or slam:** never bass alone. It sounds like a drum machine and a phone loses it: add a 50 to 70 ms crunch at 800 to 2,500 Hz.
+- **Machine:** vary a rattle by about a semitone at random. Stepping the pitch up turns it into a tune.
 - **Swing:** whoosh peaking at the fastest frame, thinner for a small weapon, plus a hint of the material.
 - **Reward:** three rising notes of one instrument beat a whole fanfare for anything seen more than once a round.
 - **Creature:** animal or human recording, pitched, with one wrong detail. Record or find; never synthesise the throat.

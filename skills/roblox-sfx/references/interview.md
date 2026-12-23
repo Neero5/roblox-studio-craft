@@ -9,6 +9,8 @@ One round. Up to four questions, each with three concrete choices, your recommen
 | Ask | Because it decides | Choices that differ in the ear |
 |---|---|---|
 | What should the player feel? | the hero sound and the silence around it | name three feelings that would lead to different layers, never "epic / more epic / most epic" |
+| Which game already sounds right, and is there a recording? | the whole style; ask this first in a game with no picked sounds | a named game; "none, show me three styles" |
+| How real may it be? | recordings or drawn shapes (S4) | like the real thing; exaggerated but physical; pure cartoon |
 | What world is it made of? | the material palette | real and heavy; toy-like and rubbery; lo-fi machine and tape |
 | How loud is it in the game's life? | the loudness size and length | heard all the time; a few times a round; once in a while |
 | Voice or tone? | whether something human or musical is in it | only things and air; a tone under it; a creature or human sound |
@@ -24,6 +26,7 @@ Translate the word, change ONE thing, and play old against new:
 | They say | Try first |
 |---|---|
 | weak, no punch | sharper attack layer 2 to 5 ms earlier, less tail, a short gap before it |
+| too realistic | drop recorded layers to one, draw the shape with synthesis, shorten the tail |
 | cheap, like a beep | swap the synth layer for a recording, add a room of 0.2 to 0.4 s |
 | too much, tiring | shorter tail, less above 5 kHz, down 3 dB |
 | muddy | cut 200 to 400 Hz in every layer but one |

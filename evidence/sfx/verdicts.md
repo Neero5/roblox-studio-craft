@@ -7,7 +7,7 @@
 They are in the skills as defaults because the owner asked for working skills the same day, and each file says that nobody has ruled on them.
 
 ## Rulings
-None yet.
+**Adopted (the owner, 2026-12-23: "Yes absolutely" to putting these lessons in the skill):** measure the games he means; settle the style on a few moments first; shuffle the options; change pitch on quick repeats. S4 is rewritten with it. S1 to S3, S6 to S10, the rest of S5, and J1 to J8 are still proposals.
 
 ## First use (Liminal Loot, 2026-12-23): the 15 most missed sounds
 45 sounds, 311 layers, almost all CC0 recordings. The owner's interview answers: clear contrast between lobby and underground; uneasy and alone; monsters as "mascot gone wrong"; never generic mobile-game pings, a casino, or loud jump scares. **Picks (the owner, 2026-12-23):** buttons A, pick up C, put down A, monster hit B, cargo A, Janitor A, going down A, breaker A, lift A, shutter A, card pack not picked, class roll A, money A, messages A, light A. No reasons given. A was Claude's first guess each time, so 12 of 14 first guesses were taken; that may also mean the first box has an advantage. Next time: shuffle the order.

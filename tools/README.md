@@ -21,7 +21,7 @@ python -I tools/sfx.py find    library.json "metal door" --max 2 --top 12   sear
 python -I tools/sfx.py render  recipe.json -o out --ogg                     build the sounds, write report.json
 python -I tools/sfx.py measure out/*.wav -o pictures                        numbers, warnings, spectrograms
 python -I tools/sfx.py mux     clip.mp4 out/slam.wav -o with-sound.mp4      put a sound on a clip
-python -I tools/sfx.py page    options.json -o picker.html                  a page to pick by ear
+python -I tools/sfx.py page    options.json -o picker.html                  a page to pick by ear; shuffles the letters and writes picker.order.json, which says what each letter was (`--keep-order`, or `keep_order` in a group, for old against new)
 ```
 
 **Recipe:** `{"base": "folder of the sources", "credits": [...], "sounds": {"id": SOUND}}`

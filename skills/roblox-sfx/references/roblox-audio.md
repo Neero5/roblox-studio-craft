@@ -17,13 +17,41 @@ Roblox now recommends the audio objects and discourages `Sound`, `SoundGroup` an
 - `AcousticSimulationEnabled` (emitter, listener and `SoundService`): walls muffle, corners bend. Worth proposing in a game with rooms and monsters; measure it on a phone first.
 - `AudioFader` changes the level on the way. Put one between a category and the output, so the volume setting reaches everything.
 
+**Quick repeats** (adopted, the owner: sounds triggered quickly "could have a slight pitch change to be less irritating to the ears"). Never the same file twice running, and a pitch that always moves by at least a quarter of its range:
+
 ```lua
--- One world sound: variants, a little random pitch, cleaned up when done.
-local function playAt(part: BasePart, def)
+local lastFile, lastPitch = {}, {}
+local random = Random.new()
+
+-- def = { ids = {...}, pitch = semitones either way }
+local function pick(name: string, def): (string, number)
+	local count, before = #def.ids, lastFile[name]
+	local file = 1
+	if count > 1 then
+		file = if before then (before - 1 + random:NextInteger(1, count - 1)) % count + 1 else random:NextInteger(1, count)
+	end
+	lastFile[name] = file
+
+	local offset, range = 0, def.pitch or 0
+	if range > 0 then
+		local old = lastPitch[name]
+		repeat
+			offset = random:NextNumber(-range, range)
+		until not old or math.abs(offset - old) >= range / 4
+		lastPitch[name] = offset
+	end
+	return def.ids[file], 2 ^ (offset / 12)
+end
+```
+
+Ranges he kept: 0.6 to 0.9 for clicks, pickups, steps and hits; 0.2 to 0.25 for sounds that are notes, so they stay in tune; 0 for long musical endings. Sounds that climb (stacks of cash, keys, cards) play in order with a rise per step, not at random.
+
+```lua
+-- One world sound, cleaned up when done.
+local function playAt(part: BasePart, name: string, def)
 	local player = Instance.new("AudioPlayer")
-	player.Asset = def.ids[math.random(#def.ids)]
+	player.Asset, player.PlaybackSpeed = pick(name, def)
 	player.Volume = def.volume or 1
-	player.PlaybackSpeed = 2 ^ ((math.random() * 2 - 1) * (def.pitch or 0.6) / 12)
 
 	local emitter = Instance.new("AudioEmitter")
 	emitter.DistanceAttenuationMode = Enum.DistanceAttenuationMode.Custom
