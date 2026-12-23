@@ -65,3 +65,11 @@ It is a second opinion, not a verdict. The owner has not picked from this set ye
 - Monster hit: punch with a 60 ms crunch on top. Shutter: chunky toy garage door (plastic slats over a rattle, blunt slam).
 - **He likes these fuller and more musical than the outside listener does.** Use the listener for faults, never to overrule him.
 - All eight picks were the first box again. The letters are shuffled from now on.
+
+## The rest of the stud set: the owner's picks (2026-12-23)
+
+"1 B, 2 B, 3 B, 4 B, 5 A, 6 A, 7 B, 8 A, 9 B", with the letters shuffled. No sound rejected, no remarks.
+
+- With shuffled letters he took A 3 times in 9, after 8 of 8 before. The first box probably did have an advantage. Shuffle always.
+- What worked: measure the games he means, settle the style on seven moments, then make the rest in it. Two options were enough once the style was right.
+- 64 files for 35 sounds were delivered. Not heard in the game yet.
