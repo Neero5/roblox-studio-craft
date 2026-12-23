@@ -90,3 +90,5 @@ It is a second opinion, not a verdict. The owner has not picked from this set ye
 - Eight loops made, two per area, not picked yet. Built from waves that fit the loop a whole number of times and from circular noise, so there is no seam.
 - Checks that mattered: mix to one channel (a hum tuned slightly apart left and right cancels itself out on a phone), take away everything under 300 Hz, and play a monster's steps on top.
 - Rare sounds belong to a place in the world (the broken lamp), not in the loop.
+- **Both versions kept, one drawn per floor** (the owner: "both options for the 4 are nice, we could add variation by making each floor pick one of the two randomly"). Drawn from a run seed, so a whole squad hears the same. Pure chance gave five the same in a row in the first test, so a version plays at most twice running.
+- A filter run from silence leaves a step at both ends of a loop: filter in a circle. Ogg adds a faint tick at the restart, FLAC does not.
