@@ -44,3 +44,15 @@ Measured on his own recordings of two such games (spectrograms next to the frame
 | Buying, the reveal | A fast upward strum of a bright chord with noise above 6 kHz, tail of about 0.9 s |
 
 Method worth keeping: **ask for recordings of games that sound right, measure those, build to the shapes, and compare spectrograms.** No audio from the games is used. Not heard or picked by the owner yet.
+
+## An outside listener: GPT-6.3 Astra (2026-12-23, asked by the owner)
+
+It hears audio; Claude does not. Its scores for the first stud set (best of each pair): lobby 9, card pack 9, money 8.5, class roll 8.5, chest 8, monster hit 6.5, shutter 4.5. Its three measurements that were checked were right.
+
+- **Too many sounds shared one vocabulary** (bubble, upward sweep, bright chord). It proposes three families: surface and UI, rewards, floors and monsters. This agrees with the owner's "clear contrast" and "mascot gone wrong".
+- **Ordinary money does not get a fanfare.** Keep the chord for a milestone.
+- **A hit or a slam that is nearly all bass is wrong twice:** it sounds like a drum machine, and a phone loses it. Put a 50 to 70 ms crunch at 800 to 2,500 Hz on top.
+- **A heavy machine must not play a tune.** Vary the pitch of a rattle by about one semitone at random instead of stepping it up.
+- Where it and the owner differ: it calls a boing on a hit a comedy sound (2.5 of 10), while the owner had picked a boing for the hit in the first round. The owner decides.
+
+It is a second opinion, not a verdict. The owner has not picked from this set yet.
