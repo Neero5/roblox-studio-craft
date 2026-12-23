@@ -56,3 +56,12 @@ It hears audio; Claude does not. Its scores for the first stud set (best of each
 - Where it and the owner differ: it calls a boing on a hit a comedy sound (2.5 of 10), while the owner had picked a boing for the hit in the first round. The owner decides.
 
 It is a second opinion, not a verdict. The owner has not picked from this set yet.
+
+## Round 2 of the stud set: the owner's picks (2026-12-23)
+
+"1 A, 2 A, 3 A, 4 A, 5 A, 6 A, 7 A, 8 A. This rounds they're much better"
+
+- Buttons, chest, card pack, money and class roll: he kept the round 1 version every time and turned down all five repairs that followed the outside listener. The jelly bubble after the chest and the chord after the money stay.
+- Monster hit: punch with a 60 ms crunch on top. Shutter: chunky toy garage door (plastic slats over a rattle, blunt slam).
+- **He likes these fuller and more musical than the outside listener does.** Use the listener for faults, never to overrule him.
+- All eight picks were the first box again. The letters are shuffled from now on.
