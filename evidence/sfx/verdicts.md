@@ -27,3 +27,20 @@ Learned while building, before anybody listened:
 - "Real material first" is wrong for this game. How far a sound may be from the real thing belongs in the interview.
 - Next: six moments in three styles (old Roblox, simulator pop, toy box). Not picked yet.
 
+
+## What "roblox-like" means (the owner, 2026-12-23)
+
+"When I say roblox-like i basically mean the sfx that most "stud slop" games have that are currntly popular on roblox"
+
+Measured on his own recordings of two such games (spectrograms next to the frame on screen; nobody listened for this list):
+
+| On screen | Shape |
+|---|---|
+| "+15K" on each rep | One sine pop, about 200 to 1,200 Hz upward in 30 to 40 ms, fastest at the start, with a full-range click at the front |
+| Shop opens | Four pops in 130 ms peaking near 900, 2,200, 1,300 and 1,200 Hz, with thin bell tones at 2.5, 3.7 and 5 kHz |
+| Click | 15 ms blip near 1.5 to 2.3 kHz and a fainter echo 35 ms later |
+| Level up, "x6" | A run of 8 or more rising notes, about 45 ms each, strong 3rd harmonic, then a held bright chord |
+| "x6" flies up | A glide from 450 to 1,050 Hz in 70 ms into a held chord, with a low sweep under it |
+| Buying, the reveal | A fast upward strum of a bright chord with noise above 6 kHz, tail of about 0.9 s |
+
+Method worth keeping: **ask for recordings of games that sound right, measure those, build to the shapes, and compare spectrograms.** No audio from the games is used. Not heard or picked by the owner yet.
