@@ -73,3 +73,10 @@ It is a second opinion, not a verdict. The owner has not picked from this set ye
 - With shuffled letters he took A 3 times in 9, after 8 of 8 before. The first box probably did have an advantage. Shuffle always.
 - What worked: measure the games he means, settle the style on seven moments, then make the rest in it. Two options were enough once the style was right.
 - 64 files for 35 sounds were delivered. Not heard in the game yet.
+
+## Quick repeats (the owner, 2026-12-23)
+
+"Quick repeated sounds that can be triggered quckly one aftr another could have a slight pitch change to be less irritating to the ears."
+
+- Built as a picker in code: never the same file twice running, and each pitch at least a quarter of the range away from the last. Ranges: 0.6 to 0.9 semitones for clicks, pickups, steps and hits; 0.2 to 0.25 for sounds that are notes, so they stay in tune; 0 for long musical endings.
+- The amount is a guess until he has used the slider page.
