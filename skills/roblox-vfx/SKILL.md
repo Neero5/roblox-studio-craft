@@ -18,7 +18,8 @@ Goal: effects that look made by a careful studio. Each one is a single named con
 2. **The owner's rulings win.** Read the game's decision log and style rules (the profile lists their paths). Any colour, size, duration, count or effect the owner has ruled on is FROZEN: never change it on your own. If a rule here disagrees with a ruling, propose the change in one line; the ruling stands until the owner says otherwise.
 3. The game's existing VFX code: its effect table or module, templates folder, pooling, quality levels, the remote that triggers effects. Build with them; never paste a second VFX system beside the first. Tables the owner tunes by hand are the owner's: add or change a row only as asked.
 4. **Production tools (optional).** If SyphoDev's roblox-ai-skills tools are on this machine (the profile's "External VFX tools" path), use them as helpers only: its browser simulator for frame strips and timing checks (cheaper than Studio captures), its texture library and generator, its Blender mesh scripts (weapons, rocks, craters, creatures), its hit-reaction module. Our rules, the owner's rulings and the cost rules still decide: no subagents unless asked, so its blind review runs only on request. Credit: SyphoDev (free licence).
-5. **Assets.** Find the game's own VFX assets (a texture and mesh pack, template effects, flipbook sheets). Use them: the look is capped by the textures and meshes, not by the rules. If the game has none and the effect needs custom textures or meshes (slash, crack, flare sheets; shard meshes), say so and propose making them (Blender, drawn sheets) before building; built-in textures alone give a generic look (A/B test 1).
+5. **The owner's taste.** Read `../../references/owner-taste.md` once: what he has said and picked over several games. The game's own rulings beat it.
+6. **Assets.** Find the game's own VFX assets (a texture and mesh pack, template effects, flipbook sheets). Use them: the look is capped by the textures and meshes, not by the rules. If the game has none and the effect needs custom textures or meshes (slash, crack, flare sheets; shard meshes), say so and propose making them (Blender, drawn sheets) before building; built-in textures alone give a generic look (A/B test 1).
 
 ## Mode A: design an effect (from a description or a reference)
 
@@ -52,6 +53,7 @@ Do not edit. Return a short ranked list: the finding, the rule it breaks (id), t
 - **X6 Screen-level effects only at the peak of rare moments.** Screen shake, impact frames, a darkened world, an inversion: brief, at the hit, never on spammable effects; strong unspammable attacks (ultimates, heavy impacts) ALWAYS get shake; seen by every player in the attack's effective range; length set per attack, kept short; off or reduced under Reduced Motion; no fast repeated full-screen flashes.
 - **X7 One bright hero shape at the peak.** One shape is clearly the brightest and crispest at the peak and carries the concept; everything else is dimmer.
 - **X8 to X15** (`references/vfx-rules.md`): the real thing, never a stand-in; white-hot core, colour at the rims; a dark copy under bright strokes; long charge, tiny release; nothing perfectly regular; erode, don't fade; layers die at different times; greyscale check. The hit flash and impact frames may cut hard (they are the tell); every other element keeps a transition.
+- **X16 to X18** (same file): a mark comes in the contact frame and never moves; in the biggest moments the world itself moves; a warning shows the danger, not the plan.
 - **E Leave the scene as found.** No changes to lighting, map, spawn or camera unless asked (propose instead); remove debug and capture hooks before reporting, or list them.
 - The identity rules of the UI skill apply unchanged: **I1** every element belongs to the game's one identity, **I2** generic fails (could this effect be in any game?), **I3** every effect has a job for the player, **I4** a benchmark lends principles only. **E1** Reduced Motion: the effect still tells the player what happened. Text: `../roblox-ui-design/references/core-rules.md` (sections Identity and Engineering).
 
@@ -75,6 +77,7 @@ Two to six lines: what changed, the brief (Mode A), what the check found, anythi
 | `references/vfx-rules.md` | A rule's exact wording or check is needed, or an audit. |
 | `references/roblox-vfx-recipes.md` | Writing or changing effect code or emitter properties. |
 | `references/studio-testing.md` | Before any Studio playtest, capture, recording or texture upload. |
+| `../../references/tournament.md` | The owner asks for a tournament, or says yes to one. |
 | `../roblox-ui-design/references/core-rules.md` | I1 to I4 or E1 in full. |
 | `../roblox-sfx/SKILL.md` | The owner wants sound for the effect: pass on the phase table. |
 | `../roblox-game-feel/SKILL.md` | The effect is good but the action still feels weak or late. |

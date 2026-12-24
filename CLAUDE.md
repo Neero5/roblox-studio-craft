@@ -3,6 +3,8 @@
 This repo is a Claude Code plugin (skills for Roblox UI, VFX, sound effects and game feel; animation and models are placeholders). It is for Roblox games in general: nothing game-specific goes in `skills/` except as a clearly labelled example.
 
 - **The owner's taste decides.** Claude proposes rules, ratings and verdicts; the owner adopts, changes or refuses. Record every verdict in `evidence/<area>/` (the owner's words quoted, never an invented reason). A rule enters `skills/` only once adopted.
+- **`references/owner-taste.md` is the owner's taste across all games,** read by every skill. Each line says whether he said it or whether it was read out of his picks. When he contradicts a line, change the line the same day.
+- **This repo is public.** Unreleased games are not named, and their hidden story is left out of quotes with square brackets.
 - **Videos never enter git** (`.gitignore`). Commit only the few frame sheets a teardown cites, as jpg, under `evidence/<area>/media/`.
 - **Sound files never enter git** (`.gitignore`): many licences forbid passing them on. Commit recipes and notes only.
 - **Evidence first:** run `tools/extract.py` (first pass whole clip, `--crop` the game area, then a `--start/--end` zoom with `--every 0.0334` for frame timing). A clip filmed off a monitor gives layout only.

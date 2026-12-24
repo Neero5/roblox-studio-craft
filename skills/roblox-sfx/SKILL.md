@@ -17,7 +17,8 @@ Goal: every sound belongs to its action and its game, lands on the exact frame, 
 1. The profile (`docs/ui-profile.md` or a file with `type: ui-profile`), its Sound block first: the sound world in a few words, what is refused, the loudness ladder, where sounds are played from. Missing? Draft it from `../../templates/project-profile.md` and ask in ONE short round.
 2. **The owner's rulings win.** Sounds they already picked are frozen. Find the list of what is silent and what has a sound; if there is none, make it by reading the code (Mode B).
 3. The game's existing sound code. Use it; never add a second sound system beside the first.
-4. Tools: `ffmpeg`, Python with numpy and Pillow. Commands: `../../tools/README.md`, section sfx.py.
+4. **The owner's taste.** Read `../../references/owner-taste.md` once: what he has said and picked over several games. The game's own rulings beat it.
+5. Tools: `ffmpeg`, Python with numpy and Pillow. Commands: `../../tools/README.md`, section sfx.py.
 
 ## Pick the mode
 
@@ -52,7 +53,7 @@ Keep a task list with these steps, so the owner sees where you are.
 2. Interview once for the whole set. A set is one family: same material palette, same room, one loudness ladder.
 3. Offer **three real alternatives** per action (different ideas, not three pitches of one file), with a plain description of each. Build the page with `sfx.py page`, which **shuffles the letters** (adopted): unshuffled, the first box won 8 of 8; shuffled, 3 of 9. Do not say which is your favourite.
 4. Wait for the picks. "None of these" and the note beside it are the most useful answers: change the idea, not the volume.
-5. Build in only what was picked. Everything that can repeat quickly **changes pitch a little each time** (adopted; code and ranges in `references/roblox-audio.md`). Split every pick into files the game can trigger, and compare each piece with the demo he picked.
+5. Build in only what was picked. He may take single sounds from another set; ask for them, and judge pairs (in and out, open and close) as pairs. Everything that can repeat quickly **changes pitch a little each time** (adopted; code and ranges in `references/roblox-audio.md`). Split every pick into files the game can trigger, and compare each piece with the demo he picked.
 6. **Another listener is welcome, not in charge.** A model that hears audio finds real faults (check its numbers). When it and the owner disagree, the owner is right: he turned down all five of its repairs.
 
 ## Mode C: audit
@@ -61,12 +62,12 @@ Do not edit. Return a ranked list: silent actions, sounds that arrive late, one 
 
 ## Rules (S1 to S10; full text in `references/sound-craft.md`)
 
-**Status:** S4 is rewritten from the owner's ruling, and the pitch change in S5 is his. The others are proposals of 2026-12-23, not yet ruled on: follow them as defaults; a ruling in the game beats them.
+**Status:** S4 is rewritten from the owner's rulings in two games, and the pitch change in S5 is his. The others are proposals of 2026-12-23, not yet ruled on: follow them as defaults; a ruling in the game beats them.
 
 - **S1 Every sound has a job:** confirm, warn, reward, place, or set a mood. No job, no sound.
 - **S2 Attack, body, tail.** Each layer does one job. Two layers with the same job: cut one.
 - **S3 Land on the frame.** Peak on contact. Feedback to a press starts at once.
-- **S4 As real as the game looks.** A realistic game starts from recordings. A stud or cartoon game starts from drawn shapes (pops, glides, plastic), with a recording only for texture.
+- **S4 As real as the game looks.** A serious game with detailed models starts from recordings, also when it has studs. A stud simulator or cartoon game starts from drawn shapes (pops, glides, plastic), with a recording only for texture. **Code may invent a creature's voice, never a person's.**
 - **S5 Budget by frequency.** Often heard: short, soft, never twice the same pitch. Rare: may be big.
 - **S6 One hero at a time.** Make room for the big hit: a breath of near silence before it is worth more than volume.
 - **S7 One meaning, one sound.** Danger never shares a recording with reward.
@@ -92,4 +93,5 @@ What to press play on, first. Then which sounds you trust least and why, anythin
 | `references/ambience.md` | Backgrounds that loop, and rare sounds on top. |
 | `references/sources.md` | Looking for recordings, or any licence question. |
 | `references/roblox-audio.md` | Uploading, or writing code that plays sound. |
+| `../../references/tournament.md` | The owner asks for a tournament, or says yes to one. |
 | `../roblox-game-feel/SKILL.md` | The sound must land together with animation, effects and camera. |

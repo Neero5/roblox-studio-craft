@@ -20,7 +20,7 @@ A click needs attack and a little body. A hit needs attack, body, weight. Only a
 - **S1 Every sound has a job.** Name it in one word: confirm, warn, reward, place, mood. If two sounds confirm the same press, one goes.
 - **S2 Attack, body, tail.** Mute each layer in turn: if the sound does not change in the measurements or the ear, delete it.
 - **S3 Land on the frame.** Contact sounds peak within 30 ms of the contact frame. A press answers in the same frame. Trim silence off the front of every file; 100 ms of it feels like lag.
-- **S4 As real as the game looks** (the owner: "a bit too realistic which don't quite fit for our game"). Decide with him how far a sound may be from the real thing before building. In a cartoon or stud game, draw the shape first and add at most one recorded layer for texture. In a realistic game, look for a recording of the thing, then of the same material, then of a bigger or smaller one shifted in pitch (down 3 to 7 semitones is heavier, up is smaller). Synthesis fills what recordings lack: weight, air, rises, machines.
+- **S4 As real as the game looks** (the owner: "a bit too realistic which don't quite fit for our game"). Decide with him how far a sound may be from the real thing before building. In a cartoon or stud game, draw the shape first and add at most one recorded layer for texture. In a realistic game, look for a recording of the thing, then of the same material, then of a bigger or smaller one shifted in pitch (down 3 to 7 semitones is heavier, up is smaller). Synthesis fills what recordings lack: weight, air, rises, machines. **Studs alone do not decide it:** in a dark, serious game with detailed studded models he picked recordings for every attack and skill, and called synthetic soldier voices "like little minions ... maybe less like electric".
 - **S5 Budget by frequency.**
 
 | How often | Length | Size | Variants |
@@ -51,4 +51,8 @@ A click needs attack and a little body. A hit needs attack, body, weight. Only a
 - **Machine:** vary a rattle by about a semitone at random. Stepping the pitch up turns it into a tune.
 - **Swing:** whoosh peaking at the fastest frame, thinner for a small weapon, plus a hint of the material.
 - **Reward:** three rising notes of one instrument beat a whole fanfare for anything seen more than once a round.
-- **Creature:** animal or human recording, pitched, with one wrong detail. Record or find; never synthesise the throat.
+- **Creature:** it almost speaks and never says a word: a mouth of its own kind (a lid, a loudspeaker, a crowd out of one mouth). All seven monster voices he picked are like this. Code may make it, because nobody knows how it sounds. A pitch in it is bent out of the voice itself, never a note laid on top ("should be their own voice, not actual notes").
+- **Person:** a real recording, or no voice. Code-made ones were all refused.
+- **A character's whole set:** one material for everything it does (fired clay; dry bone and steel; earth; wet bodies). A hard crack, then a thud. Let the surroundings answer: windows, covers, bricks.
+- **Voice and attack together:** the voice leads, about as loud as the attack, starting 20 to 30 ms after the blow so that both fronts are heard.
+- **Buttons, clocks and warnings of a serious game:** taken from things that stand in the world of the game (a crossing post, a ticket punch, a station clock), not from an interface library.

@@ -17,7 +17,8 @@ Goal: take the owner's simple mockup (plus a prompt, and references when given) 
 1. The game's profile: `docs/ui-profile.md` (or a file with `type: ui-profile`). It states the IDENTITY, an optional benchmark, the genre profile, theme vocabulary, refused effects, Reduced Motion policy, motion tokens and overrides. If it is missing, create it with the owner before designing: draft it from `../../templates/project-profile.md` (plugin root `templates/`) and what the repo shows (style guide, existing UI, the game's name and premise), then ask in ONE short round: two or three identity statements to pick from, two signature motifs from the game's premise (L8), the genre profile, and where the primary action and back/close sit (L4, L5). Save the answers as `docs/ui-profile.md`; never design on unconfirmed guesses.
 2. **The owner's rulings win.** Read the game's decision log and style rules (the profile lists their paths). Any value, layout or effect the owner has ruled on is FROZEN: never change it on your own. If a skill rule disagrees with a ruling, you may propose the change in one line; the ruling stands until the owner says otherwise.
 3. The genre profile `references/profiles/<genre>.md` and the game's existing UI kit (its panel, button and motion modules). Build with the kit; never paste a second kit beside it.
-4. **Other style skills.** If another UI style skill or component kit is installed (for example a cartoon menu kit), it pulls every build toward its own look. If its look is not the profile's identity, say so in one line, do not load its components or style rules for this work, and let the profile win.
+4. **The owner's taste.** Read `../../references/owner-taste.md` once: what he has said and picked over several games. The game's own rulings beat it.
+5. **Other style skills.** If another UI style skill or component kit is installed (for example a cartoon menu kit), it pulls every build toward its own look. If its look is not the profile's identity, say so in one line, do not load its components or style rules for this work, and let the profile win.
 
 ## Mode A: mockup to UI (the main use)
 
@@ -76,4 +77,5 @@ Two to six lines: what changed, the brief (Mode A), what the light check found, 
 | `references/profiles/<genre>.md` | Step 0. |
 | `references/roblox-recipes.md` | Writing tween or layout code. |
 | `references/review-loop.md` | Only for the full review loop. |
+| `../../references/tournament.md` | The owner asks for a tournament, or says yes to one. |
 | `../roblox-vfx/references/studio-testing.md` | Before a Studio playtest or capture (code sync and recording traps). |

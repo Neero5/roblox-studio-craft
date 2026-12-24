@@ -73,3 +73,38 @@ Notes for later areas: V12's map is a candidate reference for environment and mo
 1. The eight rules: "Adopt all" (X8 to X15).
 2. Flash exemption: "Yes, just like your reading" (the hit flash and impact frames may cut hard; everything else keeps a transition).
 3. Use SyphoDev's tools when installed: "I'd say yes" (helpers only; our rules and cost rules decide).
+
+# A second game: giants against soldiers (December 2026)
+
+Unreleased, so not named here, and what is hidden in it is left out (square brackets in the quotes). Seen from high above, always dusk or night. Each item was a tournament: several designers, same models, same camera, shuffled.
+
+## Ninth ruling (2026-12-23 and 24): effect styles
+| Moment | Won | Lost | His words |
+|---|---|---|---|
+| Burning giant, basic attacks | Light and hard edges, every flying piece trails fire | Dark pieces and dust, as dark as the street | "Dozer 1, Kettle 2" |
+| Soldier with a boiler | A thick beam of white steam, cold light where it hits | A thin bright lance (looks like a laser) | same |
+| Skater | Burning jets in turquoise | A thin drawn line (the designer's advice) | "it looks cooler ... i don't think it'll clash with Dozer as long as it stays the cyan that it has" |
+| Climber with a cable | Steel: twisted cable, sparks where it holds, dust where the giant lands | A live wire with lightning | "1 for spool" |
+| Beam of a giant | Holes with burning edges: pure black with a sharp ivory rim | Solid pieces; flat cut paper | "Effect picks: Ring 1, Hands 3, Wave 2" |
+| Burrow and burst | The same style, and the road jumps up in small slabs | Slabs and arms of earth; flat cut paper | "1 but with the burrow looks of 2, the little slabs jumping out is cool" |
+| A flood | Solid, heavy, broken: thick crests with weight | Flat curling crests; black crests | see above |
+
+- **Flat cut paper lost three times out of three** in this game.
+- **He reads an effect as a rule of the game.** On the first burrow: "I'm not sure if the skill is somewhere you aim at or you can freely move around and spur up wherever, because if it's the latter, then the effect would be hard to replicate. Also, this makes the attack much more predictable compared to the other". The brief had been wrong about the skill. It was redone under the real rule.
+- Two characters may share a kind of effect (fire) when the hue keeps them apart. Measure it, also for colour blindness.
+- Darkening the whole city is kept for one ultimate, so that it stays an event ("Yes, the two questions follow your recommendation"). Agrees with X6.
+- Time of day may change every round, "excluding the brightest times", because dusk and midnight "make it look cooler".
+
+## Tenth ruling (2026-12-24): a boss arrives, a boss is beaten
+- Arrival, six ideas: "winner 6, second 3, take a part from 1. However, I do like how 4 adds a bit of lore to the concept [...], which is the kind of thing that piques my interest, like adding lore in a subtle way". The world itself moved in the winner (ground and houses, not only light), and the final got the hidden detail of number 4. "Arrival final: version 1."
+- Exit, six ideas: "winner 1, second 3. I like how 2's [mark] leaves out blank where the monster was, a nice attention to detail touch".
+- On the final: "Problem is that the [mark] seems to appear a bit after it presses down with strength instead of exactly as the crushing press happens."
+- Then: "attention to detail matters and I don't think a [mark] imprinted on the ground should move left and right along [with it] when it's stamped on the ground".
+- Both are T1 in `references/owner-taste.md`: the mark comes in the same frame as the blow, and stays.
+
+## X16 to X18 (proposed by Claude 2026-12-24, adopted by the owner the same day: "Yes")
+| # | Rule | Evidence |
+|---|---|---|
+| X16 | **The mark belongs to the blow.** A print, crack or burn appears in the contact frame, not after it, and never moves, turns or slides afterwards. | His two corrections above |
+| X17 | **Move the world, not only the light.** For the biggest moments the street, houses and lamps react (fold, jump, go dark, stand up again). | The winners of arrival, exit and burrow |
+| X18 | **A warning shows danger, not the plan.** It says where to run from, and does not give away earlier than the rule of the skill where the attack will end. | "much more predictable" |

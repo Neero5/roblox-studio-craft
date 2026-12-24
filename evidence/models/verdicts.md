@@ -1,0 +1,19 @@
+# Models: verdicts
+
+There is no model skill yet (`skills/roblox-models` is a placeholder). These are the owner's words and picks from one game, December 2026, for whoever writes it. The game is unreleased, so it is not named here, and what is hidden in it is left out.
+
+| What he saw | His words | Read as (Claude, a proposal) |
+|---|---|---|
+| A voxel look with visible blocks | First "go with voxel", then, after seeing it from all sides: "The concept is there but I want all the models of this game be a highly detailed studded models rather than with explicit voxels" | Studs are a skin on a sculpted shape, not building blocks. Show the style from all sides before anybody models |
+| A monster that looked like a sloth | "make [it] look scarier, like less like a sloth and more like an actual monster, I feel like our mosnters shouldn't resemble real world creatures but rather unique ones" | Invented creatures. If you can name the animal, start again |
+| Four designs of one monster | "Could the furnace face + cage back work?" and "Yes, take the mix" | Offer parts, not only wholes |
+| Its fire was out while it wore armour | "with the mouth always burning is better", "some faint fire should still peak through the houses so he doesn't look like its extinguished" | The thing that makes it alive is always visible |
+| The back of the 3D model | "it looks great, though the back doesn't look that natural, it has a uniform square instead of a downwards slope that closes up around the end" | He looks at the back. No box ends |
+| A glowing hole between two forearms | He pointed out that the outline looked rude | Look at every outline once with a silly mind, before players do |
+| A wave made of creatures | "it doesn't really look like a wave, but I supposed rigging and animating it'd fix that". After a new shape: "it looks much better like that" | If the still shape does not say what it is, movement will not save it: the shape was changed in the end |
+| The same small house many times | "we might need a lot more variation, right now with the same small house it looks cheap and repetitive" | Variation is not a polish step |
+| A city he played in | "maybe for later polishes, we can add more smaller things in between to break too, right now it feels somewhat empty". Of three amounts he took "Medium" | Fill between the big things, without crowding |
+| A hotel that breaks open | "I specially like the exposed beds from the hotel, that's a funny touch" | Show what was inside. A small human detail in the ruin |
+| Weight | "maybe other monsters should be slower depending on theri weight class" | Weight is part of the design, not a number added later |
+
+**Learned while building:** turn the grey model under the real game camera before drawing it. From above, a crest hides an eye and a ring hides its legs.

@@ -12,7 +12,7 @@ Goal: the player does something and the game answers, at once and with the right
 Light by default, no subagents unless asked. Change timing before adding anything. One action at a time, then the owner plays it.
 
 ## Step 0
-Read the game's profile (weight of the world, Reduced Motion, quality levels), the owner's rulings, and the code that runs the action: who starts it, what the server confirms, where animation, effect, sound and camera are called. Draw the timeline **as it is now** before proposing anything.
+Read the game's profile (weight of the world, Reduced Motion, quality levels), the owner's rulings, `../../references/owner-taste.md` once, and the code that runs the action: who starts it, what the server confirms, where animation, effect, sound and camera are called. Draw the timeline **as it is now** before proposing anything.
 
 ## The timeline
 

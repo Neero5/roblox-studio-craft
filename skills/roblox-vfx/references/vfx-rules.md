@@ -80,6 +80,13 @@ Source: SyphoDev roblox-ai-skills (`evidence/external/syphodev-roblox-ai-skills-
 
 **Flash exemption (owner 2026-11-14: "Yes, just like your reading").** The hit flash (1 to 4 frames) and impact frames ARE the tell of the hit: they may cut on and off hard. A slash or impact shape may be born at full size on its first frame and then erode (X13). Every other element keeps a transition in and out (core R3 "never instant", X3).
 
+## X16 to X18 (adopted 2026-12-24)
+Source: the owner's picks and corrections in one game's effect tournaments (`evidence/vfx/verdicts.md`, ninth and tenth ruling). The Check lines are Claude's working-out.
+
+- **X16 The mark belongs to the blow.** A print, crack or burn appears in the contact frame, not after it, and never moves, turns or slides afterwards. Check: step through the contact frame; the mark is there in the same frame as the hit, and lies on the same spot a second later. It may cool down or fade where it is. Owner: "attention to detail matters".
+- **X17 In the biggest moments the world moves.** Not only light: the ground, houses and lamps react (fold, jump, go dark, stand up again). Only for RARE moments (X1, X6). Check: hide every particle and light; the moment still reads.
+- **X18 A warning shows danger, not the plan.** It says where to run from, and does not give away where the attack will end earlier than the rule of the skill does. Check: read the skill's rule first (who aims, when it is fixed), then ask what the other side knows at each second. Owner: "it makes the attack much more predictable".
+
 ## Anti-slop checklist for VFX
 
 Tick before calling an effect done. A "no" is a finding (in an audit) or a fix (in a build).

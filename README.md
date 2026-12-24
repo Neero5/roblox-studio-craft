@@ -30,6 +30,7 @@ Copy `templates/project-profile.md` into the game's repo (for example `docs/ui-p
 - `skills/roblox-sfx/` sound effects: one moment, a whole set, or an audit; style first (measured from games that sound right), rules S1 to S10 (S4 and the pitch change ruled on by the owner, the rest proposed)
 - `skills/roblox-game-feel/` one timeline per action; rules J1 to J8 (proposed, not ruled on yet)
 - `skills/roblox-animation/`, `skills/roblox-models/` empty placeholders
+- `references/owner-taste.md` the owner's taste over several games, read by every skill; `references/tournament.md` how to let several designers compete, only when asked
 - `evidence/<area>/` teardown notes per clip, key frame sheets in `media/`, the owner's verdicts
 - `tools/extract.py` clip -> contact sheets, motion graph, frame strips, bursts (needs ffmpeg, Python, Pillow, numpy)
 - `tools/sfx.py` index a sound library, render layered sounds, measure them, put them on a clip, build a page to pick by ear

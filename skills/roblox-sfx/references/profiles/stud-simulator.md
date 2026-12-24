@@ -21,4 +21,5 @@ Everything built from pop, glide and chord becomes one sound. Split it:
 ## What he picked (one game; taste, not law)
 - Fuller and more musical than an outside listener advised: a bubble after a chest lands and a chord after money both stayed.
 - Monster hit: a punch with a 60 ms crunch on top. Shutter: plastic slats over a rattle, blunt slam.
+- Refused in the lobby music: a tune like a nursery ("too like childish ... a bit irritating"). The loop he hears longest has to grow up a little.
 - Refused: a slide whistle under a pop ("little flute sound"), and layered realistic recordings.
