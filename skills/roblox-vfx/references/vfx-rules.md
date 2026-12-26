@@ -87,6 +87,11 @@ Source: the owner's picks and corrections in one game's effect tournaments (`evi
 - **X17 In the biggest moments the world moves.** Not only light: the ground, houses and lamps react (fold, jump, go dark, stand up again). Only for RARE moments (X1, X6). Check: hide every particle and light; the moment still reads.
 - **X18 A warning shows danger, not the plan.** It says where to run from, and does not give away where the attack will end earlier than the rule of the skill does. Check: read the skill's rule first (who aims, when it is fixed), then ask what the other side knows at each second. Owner: "it makes the attack much more predictable".
 
+## X19 (written 2026-12-26)
+Written with the owner's yes to adding it. The case behind it is Claude's own mistake, caught before he saw it, so he has not ruled on one yet.
+
+- **X19 Nothing harmless wears the colour of danger.** If a red area on the ground means "leave", then no puddle, glow, light or trail that does nothing may look like it, at any time of day. Light changes colours: a magenta puddle came out red at dusk and read as a warning area. Check: put the warning and every leftover of the effect into one picture, in the reddest light the game has. Would you run from the wrong one? Move the harmless one away in hue, make it darker, or give the warning an edge that nothing else has.
+
 ## Anti-slop checklist for VFX
 
 Tick before calling an effect done. A "no" is a finding (in an audit) or a fix (in a build).

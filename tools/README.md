@@ -32,3 +32,25 @@ python -I tools/sfx.py page    options.json -o picker.html                  a pa
 **Report:** loudness is the loudest 400 ms (ITU-R BS.1770 filter; checked against pyloudnorm on 40 recordings, within 0.05 dB). `low` to `air` are shares of the energy. FAIL and WARN must be fixed or explained; NOTE is for judgement.
 
 **Picker:** `{"title", "lead", "groups": [{"id", "title", "note", "options": [{"file", "text", "loop"}]}]}`. One self-contained page; the owner copies the picks as text.
+
+# pick_page.py
+
+Builds the page on which the owner picks between films, sounds, pictures or small web pages (`.html`). Needs only Python.
+
+```
+python -I tools/pick_page.py spec.json -o page [--seed 7] [--keep-order]
+```
+`spec.json`: `{"title", "lead", "note", "groups": [{"name", "text", "options": [{"file", "id", "poster", "idea", "weak"}]}]}`, paths relative to the spec.
+- **Two or more options:** shuffled, numbered, with Winner, Second, None of these and a note. `idea` and `weak` hide behind a button.
+- **One option:** Yes or No. `"today": "old.mp4"` adds a switch to what the game has now.
+- `"file": ["a.png", "b.png"]` shows several in one option.
+- Writes `page/` (put this online, privately) and `page.order.json` beside it: which number was whose. **The key never goes on the page.**
+
+For sounds alone, `sfx.py page` makes one single file. This one is for everything that has a picture.
+
+# check_moves.py
+
+```
+python -I tools/check_moves.py moves.json [name ...] [--turn 60] [--rig other.json]
+```
+Checks movement files (format: `skills/roblox-animation/references/movement-files.md`). WRONG has to be repaired, a note has to be looked at. It cannot say whether a movement looks right.

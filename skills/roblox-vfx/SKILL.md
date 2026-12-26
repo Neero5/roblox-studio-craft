@@ -54,6 +54,7 @@ Do not edit. Return a short ranked list: the finding, the rule it breaks (id), t
 - **X7 One bright hero shape at the peak.** One shape is clearly the brightest and crispest at the peak and carries the concept; everything else is dimmer.
 - **X8 to X15** (`references/vfx-rules.md`): the real thing, never a stand-in; white-hot core, colour at the rims; a dark copy under bright strokes; long charge, tiny release; nothing perfectly regular; erode, don't fade; layers die at different times; greyscale check. The hit flash and impact frames may cut hard (they are the tell); every other element keeps a transition.
 - **X16 to X18** (same file): a mark comes in the contact frame and never moves; in the biggest moments the world itself moves; a warning shows the danger, not the plan.
+- **X19 Nothing harmless wears the colour of danger** (same file): a leftover on the ground must not look like a warning area, at any time of day.
 - **E Leave the scene as found.** No changes to lighting, map, spawn or camera unless asked (propose instead); remove debug and capture hooks before reporting, or list them.
 - The identity rules of the UI skill apply unchanged: **I1** every element belongs to the game's one identity, **I2** generic fails (could this effect be in any game?), **I3** every effect has a job for the player, **I4** a benchmark lends principles only. **E1** Reduced Motion: the effect still tells the player what happened. Text: `../roblox-ui-design/references/core-rules.md` (sections Identity and Engineering).
 
@@ -77,7 +78,7 @@ Two to six lines: what changed, the brief (Mode A), what the check found, anythi
 | `references/vfx-rules.md` | A rule's exact wording or check is needed, or an audit. |
 | `references/roblox-vfx-recipes.md` | Writing or changing effect code or emitter properties. |
 | `references/studio-testing.md` | Before any Studio playtest, capture, recording or texture upload. |
-| `../../references/tournament.md` | The owner asks for a tournament, or says yes to one. |
+| `../roblox-tournament/SKILL.md` | The owner asks for a tournament, or says yes to one. |
 | `../roblox-ui-design/references/core-rules.md` | I1 to I4 or E1 in full. |
 | `../roblox-sfx/SKILL.md` | The owner wants sound for the effect: pass on the phase table. |
 | `../roblox-game-feel/SKILL.md` | The effect is good but the action still feels weak or late. |

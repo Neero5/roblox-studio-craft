@@ -1,6 +1,6 @@
 # roblox-studio-craft
 
-A Claude Code plugin that turns a simple Roblox UI mockup (plus a prompt, and references when useful) into a **professional, on-identity UI: layout, look and motion**, for any Roblox game, instead of generic "AI slop", and builds **professional Roblox VFX** (abilities, hits, auras, reveals, cutscenes) sized and timed for how often they play. It also designs **sound effects** in the style of games you name, in layers, and lets you pick them by ear, and tunes **game feel**: animation, effects, sound and camera on one timeline. Animation and model skills are empty placeholders for now.
+A Claude Code plugin that turns a simple Roblox UI mockup (plus a prompt, and references when useful) into a **professional, on-identity UI: layout, look and motion**, for any Roblox game, instead of generic "AI slop", and builds **professional Roblox VFX** (abilities, hits, auras, reveals, cutscenes) sized and timed for how often they play. It also designs **sound effects** in the style of games you name, in layers, and lets you pick them by ear, and tunes **game feel**: animation, effects, sound and camera on one timeline, makes and checks **body movement**, and runs **design tournaments**: several designers, one shuffled page, you pick. The model skill is an empty placeholder for now.
 
 It is built from real reference clips: each clip is turned into frames and measurements (`tools/extract.py`), torn down into a note (`evidence/`), and the rules distilled from them are ruled on by the owner before they enter a skill.
 
@@ -13,7 +13,7 @@ In Claude Code:
 Update later with `/plugin marketplace update roblox-studio-craft`.
 
 ## Call a skill by its full name
-Plugin skills are namespaced: `/roblox-studio-craft:roblox-ui-design`, `/roblox-studio-craft:roblox-vfx`, `/roblox-studio-craft:roblox-sfx` and `/roblox-studio-craft:roblox-game-feel`. Start a request with one of these to load the skill for certain.
+Plugin skills are namespaced: `/roblox-studio-craft:roblox-ui-design`, `/roblox-studio-craft:roblox-vfx`, `/roblox-studio-craft:roblox-sfx`, `/roblox-studio-craft:roblox-game-feel`, `/roblox-studio-craft:roblox-animation` and `/roblox-studio-craft:roblox-tournament`. Start a request with one of these to load the skill for certain.
 
 ## Optional: SyphoDev's VFX tools
 The VFX skill can use the simulator, textures and Blender scripts from https://github.com/SyphoDev-yt/roblox-ai-skills (free licence; credit SyphoDev). Clone it anywhere and put its path in the game's profile ("External VFX tools"). Do NOT run its `install.sh` as is: it installs unnamespaced `roblox-vfx` and `roblox-ui` skills that would compete with ours. If you install it, delete those two folders from `~/.claude/skills` afterwards.
@@ -26,12 +26,16 @@ Copy `templates/project-profile.md` into the game's repo (for example `docs/ui-p
 
 ## Layout
 - `skills/roblox-ui-design/` the skill: `SKILL.md` (mockup to UI, build, audit) + `references/` (layout craft, core rules, genre profiles, Roblox recipes, the opt-in full review loop)
-- `skills/roblox-vfx/` the VFX skill: `SKILL.md` (design, build, audit an effect) + `references/` (rules X1 to X6, frequent and rare tiers, Roblox VFX recipes)
+- `skills/roblox-vfx/` the VFX skill: `SKILL.md` (design, build, audit an effect) + `references/` (rules X1 to X19, frequent and rare tiers, Roblox VFX recipes)
 - `skills/roblox-sfx/` sound effects: one moment, a whole set, or an audit; style first (measured from games that sound right), rules S1 to S10 (S4 and the pitch change ruled on by the owner, the rest proposed)
 - `skills/roblox-game-feel/` one timeline per action; rules J1 to J8 (proposed, not ruled on yet)
-- `skills/roblox-animation/`, `skills/roblox-models/` empty placeholders
-- `references/owner-taste.md` the owner's taste over several games, read by every skill; `references/tournament.md` how to let several designers compete, only when asked
+- `skills/roblox-animation/` body movement: what really plays, make one, build it in; rules M1 to M9 (proposed, not ruled on yet)
+- `skills/roblox-tournament/` asks what is needed (movement, effects, sound, shapes and names), how big and where to stop, then brief, versions, one shuffled page, picks, and a list of what is still missing
+- `skills/roblox-models/` empty placeholder
+- `references/owner-taste.md` the owner's taste over several games, read by every skill
 - `evidence/<area>/` teardown notes per clip, key frame sheets in `media/`, the owner's verdicts
 - `tools/extract.py` clip -> contact sheets, motion graph, frame strips, bursts (needs ffmpeg, Python, Pillow, numpy)
 - `tools/sfx.py` index a sound library, render layered sounds, measure them, put them on a clip, build a page to pick by ear
+- `tools/pick_page.py` a page to pick from: films, sounds, pictures; shuffled, or new against today
+- `tools/check_moves.py` checks movement files: loops that jump, joints that turn too far
 - `templates/` teardown and project-profile templates

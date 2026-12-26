@@ -123,7 +123,7 @@ Unreleased, so not named here, and what is hidden in it is left out. Serious, da
 - All from CC0 recordings this time. **In this game S4 means recordings,** the opposite of the stud game, and he did not refuse one of them.
 - What won: *everything about a character is made of one material* (three of seven), *a hard crack, then a thud* (two), *the surroundings answer* with windows, covers and bricks (two). *Silence before the blow* won nothing as a style, but two of the winners have that silence inside.
 - One character keeps the sounds the game already had.
-- All other skills, 29 scenes by the winners: "Skill sounds. Yes to all of them." **Once a style is picked, its designer can finish the set without another comparison.**
+- All other skills, 29 scenes by the winners: "Skill sounds. Yes to all of them." Later six more: "Yes to all of them." **Once a style is picked, its designer can finish the set without another comparison.**
 
 ## Voice against attack (2026-12-24)
 "Balance picks: Dozer 2, The Ring 2, The Hands 2, The Wave 2." In all four the voice leads. In numbers: about as loud as the attack, still 1 dB under it in the first half second, and in three of the four starting 0.02 to 0.03 s after the blow, so that both fronts are heard.

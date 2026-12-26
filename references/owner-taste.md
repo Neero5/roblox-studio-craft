@@ -2,7 +2,7 @@
 
 Read this once per session, before proposing a look or a sound. It collects what the owner has said and picked over several games. It is taste, not law: a ruling in the game you work on beats it, and so does his newest word.
 
-**Status of a line.** *His words* = he said it. *From his picks* = Claude read it out of what he chose; a proposal until he rules on it. Evidence: `evidence/sfx/verdicts.md`, `evidence/vfx/verdicts.md`, `evidence/ui/verdicts-2026-12-24.md`, `evidence/models/verdicts.md`.
+**Status of a line.** *His words* = he said it. *From his picks* = Claude read it out of what he chose; a proposal until he rules on it. Evidence: `evidence/sfx/verdicts.md`, `evidence/vfx/verdicts.md`, `evidence/ui/verdicts-2026-12-24.md`, `evidence/models/verdicts.md`, `evidence/animation/verdicts.md`.
 
 ## In every area
 
@@ -18,6 +18,7 @@ Read this once per session, before proposing a look or a sound. It collects what
 | T8 | **Proven mechanics, fresh characters.** Satisfying and familiar beats clever. He names MOBAs as the model for kits, screens and statistics. | His words: he does not want ideas "trying too hard to be unique" |
 | T9 | **The effect must fit the rule of the skill.** He checks who aims, what a warning gives away and whether it can be built. Give a designer the real rule and the real numbers before the first drawing. | His words: "it makes the attack much more predictable"; "the effect would be hard to replicate" |
 | T10 | **What already works stays.** Ask before replacing a sound, a screen or a shape he has lived with. | From his picks: he kept the game's own sounds over a new set he had just picked |
+| T11 | **Every attack looks like itself.** A borrowed gesture is a gap, not a saving. | From his picks: five movements of one monster, each with an outline of its own, all accepted at once |
 
 ## Two sides of his ear and eye
 
@@ -37,4 +38,6 @@ He refused realism in one game and refused synthesis in the next. Both were righ
 - **One small remark is a real order.** "It seems a bit forced" and "a bit after" each named a true fault. Change exactly that and show it again.
 - **Ask him** about looks, sounds, names, prices and anything that cannot be undone. **Do not ask** about simple code choices: take the recommended one and write it down.
 - **Judge in the place it is used:** from the real game camera, the voice together with the attack, the whole encounter and not one file.
+- **With a picked style, one good version is enough.** New next to what the game has today, everything else the same, yes or no. Eight of eight (three arrivals, five attacks).
+- **He notices what is missing.** "Wait, why did we not design" the other three? Give him the list of gaps before he has to ask.
 - **Tell him the weak point yourself,** and what you could not check. Never sell.

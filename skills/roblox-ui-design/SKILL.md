@@ -77,5 +77,5 @@ Two to six lines: what changed, the brief (Mode A), what the light check found, 
 | `references/profiles/<genre>.md` | Step 0. |
 | `references/roblox-recipes.md` | Writing tween or layout code. |
 | `references/review-loop.md` | Only for the full review loop. |
-| `../../references/tournament.md` | The owner asks for a tournament, or says yes to one. |
+| `../roblox-tournament/SKILL.md` | The owner asks for a tournament, or says yes to one. |
 | `../roblox-vfx/references/studio-testing.md` | Before a Studio playtest or capture (code sync and recording traps). |

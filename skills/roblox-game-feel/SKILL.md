@@ -43,6 +43,7 @@ Everything counts from **contact (0 ms)**. Write one row per part, for the actio
 ## Modes
 - **Design or fix one action:** the two timelines, the size on the ladder, then the change with the most effect first. Code patterns: `references/timing.md`. Hand the look and the sound to their skills with the row's time and length as the brief.
 - **Audit a game:** list the ten most frequent actions and the five most important ones. For each: size on the ladder, what is missing, what is late, one fix. Do not edit; the owner picks.
+- **After a skill was changed:** go through its movement, effect, sound, voice, warning and icon. For each: still fits, needs a new time, or shows something the skill no longer does. Hand the owner the list. Things made for the old skill go on playing without any error, so nobody notices.
 
 ## Check
 Capture the contact frame and the two around it: flash, flinch and pause together? Read the sound's `peak_at` and add its start time: within 30 ms of contact? Do the action ten times in a row: still good? Reduced Motion on: still clear? Then say what only playing can tell: weight, rhythm, annoyance.

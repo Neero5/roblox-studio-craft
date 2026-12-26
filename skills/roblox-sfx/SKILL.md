@@ -93,5 +93,5 @@ What to press play on, first. Then which sounds you trust least and why, anythin
 | `references/ambience.md` | Backgrounds that loop, and rare sounds on top. |
 | `references/sources.md` | Looking for recordings, or any licence question. |
 | `references/roblox-audio.md` | Uploading, or writing code that plays sound. |
-| `../../references/tournament.md` | The owner asks for a tournament, or says yes to one. |
+| `../roblox-tournament/SKILL.md` | The owner asks for a tournament, or says yes to one. |
 | `../roblox-game-feel/SKILL.md` | The sound must land together with animation, effects and camera. |

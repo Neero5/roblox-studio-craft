@@ -102,6 +102,11 @@ Unreleased, so not named here, and what is hidden in it is left out (square brac
 - Then: "attention to detail matters and I don't think a [mark] imprinted on the ground should move left and right along [with it] when it's stamped on the ground".
 - Both are T1 in `references/owner-taste.md`: the mark comes in the same frame as the blow, and stays.
 
+## Eleventh ruling (2026-12-26): the other three arrive
+"Wait, why did we not design the arrival of" the other three? Only one of four bosses had been drawn, and nobody had said so. They were then made in one session, one version each, in the styles he had already picked for them, cut to sounds he had already accepted. **"The three arrivals. Yes to all of them."** Asked whether the pieces that roll over the street in those seconds should hurt or push anybody: **"Only for show"**.
+
+Read as (Claude): with a picked style, one good version is enough. And a list of who has what comes before the word "done".
+
 ## X16 to X18 (proposed by Claude 2026-12-24, adopted by the owner the same day: "Yes")
 | # | Rule | Evidence |
 |---|---|---|
