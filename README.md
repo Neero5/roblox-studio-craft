@@ -28,10 +28,10 @@ Copy `templates/project-profile.md` into the game's repo (for example `docs/ui-p
 - `skills/roblox-ui-design/` the skill: `SKILL.md` (mockup to UI, build, audit) + `references/` (layout craft, core rules, genre profiles, Roblox recipes, the opt-in full review loop)
 - `skills/roblox-vfx/` the VFX skill: `SKILL.md` (design, build, audit an effect) + `references/` (rules X1 to X19, frequent and rare tiers, Roblox VFX recipes)
 - `skills/roblox-sfx/` sound effects: one moment, a whole set, or an audit; style first (measured from games that sound right), rules S1 to S10 (S4 and the pitch change ruled on by the owner, the rest proposed)
-- `skills/roblox-game-feel/` one timeline per action; rules J1 to J8 (proposed, not ruled on yet)
-- `skills/roblox-animation/` body movement: what really plays, make one, build it in; rules M1 to M9 (proposed, not ruled on yet)
+- `skills/roblox-game-feel/` one timeline per action; rules J1 to J8 (adopted)
+- `skills/roblox-animation/` body movement: what really plays, make one, build it in; rules M1 to M9 (adopted)
 - `skills/roblox-tournament/` asks what is needed (movement, effects, sound, shapes and names), how big and where to stop, then brief, versions, one shuffled page, picks, and a list of what is still missing
-- `skills/roblox-models/` creatures, characters, buildings: body studies, building by script in Blender, parts and joints, the traps on the way into Roblox; rules F1 to F12 (those marked *his* come from his words, the rest is proposed)
+- `skills/roblox-models/` creatures, characters, buildings: body studies, building by script in Blender, parts and joints, the traps on the way into Roblox; rules F1 to F12 (adopted)
 - `references/owner-taste.md` the owner's taste over several games, read by every skill
 - `evidence/<area>/` teardown notes per clip, key frame sheets in `media/`, the owner's verdicts
 - `tools/extract.py` clip -> contact sheets, motion graph, frame strips, bursts (needs ffmpeg, Python, Pillow, numpy)

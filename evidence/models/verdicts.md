@@ -27,4 +27,6 @@ The owner's words and picks from one game, December 2026. `skills/roblox-models`
 | How a giant should lose whose body is above the picture, so that only its legs are seen | "I'd rather all it's limbs still being attached on the top but simply going limp, this way we don't break the massive giant at the top illusion" | What stays hidden is part of the design. No state may give it away |
 | Three body colours that are close to colours with a meaning (healing, another giant) | "green included", "orange included", "violet included" | He may overrule the colour plan for a body. Whether the attacks may share the colour is a new question |
 
+**F1, F3, F6, F9, F10, F11 and F12 adopted (the owner, 2026-12-27):** "They all sound right. Adapt them all", after reading each one in a short plain version, without a finished thing beside it. F3 comes after F1, as Claude had suggested. The other five rules come from his words above.
+
 **Learned while building:** turn the grey model under the real game camera before drawing it. From above, a crest hides an eye and a ring hides its legs.

@@ -17,7 +17,7 @@ One version of each, made by one session without a competition. He saw every one
 
 **Told before he answered:** the basic attack and the wind-up of the ultimate leave the top of the picture for a moment, the whip is very short, the rolling may look calm. He said yes with that.
 
-**Read as (Claude, proposals, now M1 to M9 in the skill):**
+**Read as (Claude, then proposals; M1 to M9 in the skill came from here):**
 - One outline for each attack beats a richer version of a shared one.
 - The hang before the fall, and the way back after it, are what makes it heavy.
 - New next to today is a fair and quick way to judge.
@@ -30,6 +30,8 @@ One version of each, made by one session without a competition. He saw every one
 A tournament with several versions of each movement. What he refused, in his words:
 - "I don't like how it's arms bend sharply inwards, it bends way too much", about a giant with many long arms. The other session set a limit after that: shoulder and elbow together under about 150 degrees.
 - "just straight up makes it float for some reason", about one that hangs from the houses. **Read as (Claude):** nothing rises or hangs without a cause that can be seen.
+
+**M1 to M9 adopted (the owner, 2026-12-27):** "They all sound right. Adapt them all", after reading each one in a short plain version, without a finished thing beside it. M9 was softened on Claude's suggestion, because he had accepted two movements that leave the picture for a moment: never at the hit.
 
 ## Earlier (2026-12-23 and 24)
 Walks, idles and attacks of four giants were accepted as shown, by eye. What he said about movement then is in `evidence/models/verdicts.md` (weight, shape before movement) and `evidence/vfx/verdicts.md` (a mark comes with the blow and stays).

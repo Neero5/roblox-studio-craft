@@ -6,7 +6,7 @@ description: "Roblox game feel (juice): make an action land by putting animation
 
 Goal: the player does something and the game answers, at once and with the right weight. Most weak actions are not missing an effect. Their parts arrive at different moments. This skill owns **when** and **how much**; `roblox-vfx`, `roblox-sfx` and `roblox-ui-design` own what each part looks and sounds like.
 
-**Status: J1 to J8 were proposed by Claude on 2026-12-23 and are not yet ruled on by the owner.** Rulings in the game and rules X1, X2, X6 of the VFX skill beat them.
+**Status:** J1 to J8 were written by Claude and adopted by the owner on 2026-12-27 ("They all sound right"). The starting numbers in this skill are still guesses. Rulings in the game and rules X1, X2, X6 of the VFX skill beat them.
 
 ## Cost rules (always)
 Light by default, no subagents unless asked. Change timing before adding anything. One action at a time, then the owner plays it.

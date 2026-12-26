@@ -6,7 +6,7 @@ description: "Roblox body movement: design, build or audit animations of charact
 
 Goal: with the sound off, no effects and the camera of the game, you see **which** attack is coming, **when** it hits and **how heavy** it was.
 
-**Status:** written on 2026-12-26 with the owner's yes to having this skill. Behind it are five attack movements of one giant and three boss arrivals, all accepted at first sight (`evidence/animation/verdicts.md`). The rules M1 to M9 are Claude's reading of that work: he said yes to the movements, he has not ruled on the rules. Nothing of it has been tried in a round yet. His rulings in the game beat them.
+**Status:** written on 2026-12-26 with the owner's yes to having this skill. Behind it are five attack movements of one giant and three boss arrivals, all accepted at first sight (`evidence/animation/verdicts.md`). The rules M1 to M9 were written by Claude and adopted by the owner on 2026-12-27 ("They all sound right"). Nothing of it has been tried in a round yet. His rulings in the game beat them.
 
 ## Cost rules (always)
 - **Light by default.** No subagents, no whole character unless he asked for it. One movement, one film, one round of fixes.
@@ -42,7 +42,7 @@ A whole set, or a new style: offer a tournament (`../roblox-tournament/SKILL.md`
 - **M6 From rest to rest.** A movement begins and ends in the rest pose, or in the first pose of the one that follows. The way back is part of it, so the code has nothing to patch.
 - **M7 What is thrown leaves the body.** Measure where the hand or lip is at that second and start the thing there.
 - **M8 A state is a pose.** Tired, stunned, lying there: seen on the body at a glance (T7), and still as large as what players have to hit.
-- **M9 It stays in the picture.** The highest pose fits the game's camera, and does not hide the player it threatens. Only playing can settle the second half.
+- **M9 It stays in the picture.** The highest pose fits the game's camera. It may leave the picture for a moment, never at the hit. It does not hide the player it threatens. Only playing can settle the second half.
 
 ## Into the game
 Which movement plays when, as a table in the game's own numbers ("0 to hit onto 0 to 0.5"). Then what in the code works against it: a layer that sinks the body, a part that is held in place, a mix that cuts off the hang. Details: `references/movement-files.md`.

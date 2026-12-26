@@ -6,7 +6,7 @@ description: "Roblox 3D models: design, build, split, check and bring in creatur
 
 Goal: a shape that is itself from the game's camera, at a glance and in black, that can move the way the game needs, and that looks the same in Roblox as in the picture the owner said yes to.
 
-**Status:** written on 2026-12-27 out of one unreleased game: nine giants, four soldiers, a turret and nine buildings that he accepted, and twelve bodies that he did not take. His words are in `evidence/models/verdicts.md`. Rules marked *his* come from them. The others are Claude's reading and wait for his ruling. **Nobody has measured any of these models on a phone.**
+**Status:** written on 2026-12-27 out of one unreleased game: nine giants, four soldiers, a turret and nine buildings that he accepted, and twelve bodies that he did not take. His words are in `evidence/models/verdicts.md`. Rules marked *his* come from them. F7 widens a remark he made about one monster. The other seven were written by Claude and adopted by the owner on 2026-12-27 ("They all sound right"). **Nobody has measured any of these models on a phone.**
 
 ## Cost rules (always)
 - **Early and rough beats late and finished.** He looks after the first few rough shapes, not after the last one.
@@ -42,7 +42,7 @@ Run `tools/check_model.py`, look at it in Studio in the game's light, and list w
 ## Rules
 - **F1 A being, not an object.** For anything alive: posture, weight, something inside, and you can see where its attention is. If it could be a tool, furniture or a building, it fails. If nobody can say what it wants, it fails.
 - **F2 Invented** (*his*). No real animal, no known character. Can you name the animal? Start again. One familiar part, used wrongly, is fine.
-- **F3 Black at 100 pixels.** From the game's camera, beside the whole cast, nobody mixes two of them up.
+- **F3 Black at 100 pixels.** From the game's camera, beside the whole cast, nobody mixes two of them up. It comes after F1, never instead of it: the twelve bodies that failed had perfect outlines.
 - **F4 The game's camera first, then every side** (*his*: he looked at the back and found a box). No side is left unfinished, no part ends like a crate.
 - **F5 Studs are a skin** in a detailed game (*his*), one even pattern that lies on the shape. In a stud toy game they are the shape.
 - **F6 A few parts, made well** (T6). Detail follows how the thing is built or grown: plates overlap, ribs end somewhere, roots come out of something.
