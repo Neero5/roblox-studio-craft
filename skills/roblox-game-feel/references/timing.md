@@ -5,12 +5,11 @@ Each number says where it comes from. "Guess" means Claude's starting point, no 
 ## Hit pause
 | Size | Start at | Source |
 |---|---|---|
-| light | 0 to 60 ms | guess: many hits a second in a crowd |
-| medium | 60 to 100 ms | guess |
+| light, medium | none in a fight of many. In a duel game ask first, then try 0 to 60 and 60 to 100 ms | the owner's choice; the lengths are guesses |
 | heavy, unspammable | 100 to 180 ms | guess |
 | duel games, for comparison | 8, 12, 15 frames (133, 200, 250 ms) for light, medium, hard | Street Fighter V, [Jason de Heras](https://threadreaderapp.com/thread/1385104062157254660) |
 
-Fighting games may freeze longer because two players share one fight. Devil May Cry 5 pauses on heavy attacks only, God of War on every hit (same source): it is a choice about the character of the game, so ask the owner.
+Fighting games may freeze longer because two players share one fight. Devil May Cry 5 pauses on heavy attacks only, God of War on every hit (same source): it is a choice about the character of the game. **The owner chose on 2026-12-27, for a fight with up to nine players: only heavy hits pause.** Take that as the start for other games with many fighters, and ask in a duel.
 
 ## Camera
 | Size | Shake | Source |

@@ -1,6 +1,6 @@
 # Sound craft
 
-**Status:** proposed by Claude on 2026-12-23 from general sound design practice, except S4 and the pitch change in S5, which are the owner's rulings of the same day. Verdicts: `evidence/sfx/verdicts.md`.
+**Status:** written by Claude on 2026-12-23 from general sound design practice and adopted by the owner on 2026-12-27. S4 and the pitch change in S5 are his own rulings. Verdicts: `evidence/sfx/verdicts.md`.
 
 ## The layers
 
@@ -30,7 +30,7 @@ A click needs attack and a little body. A hit needs attack, body, weight. Only a
 | a few times a round | 0.5 to 2.5 s | `big` | 1 to 2 |
 | rare (boss, reveal, win) | up to its whole length | `moment` | 1 |
 
-- **S6 One hero at a time.** 80 to 200 ms of near silence before the biggest hit. Pull other sounds down while it plays.
+- **S6 One hero at a time, only for rare moments:** an arrival, an ultimate, the final blow. 80 to 200 ms of near silence before it, and other sounds pulled down while it plays. Ordinary heavy hits do not get this: with many players the mix would pump.
 - **S7 One meaning, one sound.** Rising = gained, falling = lost, is a promise: keep it across the game. The same recording may serve two actions only if they mean the same.
 - **S8 Works on a phone.** If `low` is above 0.8 in the report, a phone player hears nothing: add body. Check `mono_loss_db`.
 - **S9 Place it.** World sounds use an emitter with a distance curve. In a scary game direction is information, so a monster that plays the same in both ears is a fault.

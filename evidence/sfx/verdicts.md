@@ -1,15 +1,17 @@
 # Sound and game feel: verdicts
 
-## Proposed (Claude, 2026-12-23, awaiting the owner's ruling)
+## Proposed (Claude, 2026-12-23; all adopted by 2026-12-27, see Rulings)
 - **S1 to S10** (`skills/roblox-sfx/references/sound-craft.md`): from general sound design practice. No clip of the owner's has been torn down for sound yet.
 - **J1 to J8** (adopted on 2026-12-27, see Rulings; `skills/roblox-game-feel/SKILL.md`): from general game feel practice; the hit pause comparison has a source, the starting numbers are guesses.
 
-They are in the skills as defaults because the owner asked for working skills the same day, and each file says that nobody has ruled on them.
+They went into the skills as defaults because the owner asked for working skills the same day.
 
 ## Rulings
-**Adopted (the owner, 2026-12-23: "Yes absolutely" to putting these lessons in the skill):** measure the games he means; settle the style on a few moments first; shuffle the options; change pitch on quick repeats. S4 is rewritten with it. S1 to S3, S6 to S10, and the rest of S5 are still proposals.
+**Adopted (the owner, 2026-12-23: "Yes absolutely" to putting these lessons in the skill):** measure the games he means; settle the style on a few moments first; shuffle the options; change pitch on quick repeats. S4 is rewritten with it. S1 to S3, S6 to S10, and the rest of S5 were still proposals then.
 
 **J1 to J8 adopted (the owner, 2026-12-27):** "They all sound right. Adapt them all", after reading each one in a short plain version, without a finished thing beside it. The starting numbers are still guesses.
+
+**The rest adopted (the owner, 2026-12-27):** "Yes to all, S6 your way, A". That is S1, S2, S3, the rest of S5, S7 to S10, and that code may invent a creature's voice but never a person's. S6 only for rare moments, as Claude had suggested. **A** is his choice of which hits pause: only heavy ones, not every hit a little. Read in a short plain version, nothing was played.
 
 ## First use (Liminal Loot, 2026-12-23): the 15 most missed sounds
 45 sounds, 311 layers, almost all CC0 recordings. The owner's interview answers: clear contrast between lobby and underground; uneasy and alone; monsters as "mascot gone wrong"; never generic mobile-game pings, a casino, or loud jump scares. **Picks (the owner, 2026-12-23):** buttons A, pick up C, put down A, monster hit B, cargo A, Janitor A, going down A, breaker A, lift A, shutter A, card pack not picked, class roll A, money A, messages A, light A. No reasons given. A was Claude's first guess each time, so 12 of 14 first guesses were taken; that may also mean the first box has an advantage. Next time: shuffle the order.
@@ -117,7 +119,7 @@ Unreleased, so not named here, and what is hidden in it is left out. Serious, da
 ## Soldier voices: all twelve dropped (2026-12-24)
 "They sound hella weird bro lmao, they're like little minions or something like that with those synthetic voices, maybe less like electric or whatever you call it."
 
-- Same tools as the giants, opposite result. **Code can invent a creature. It cannot imitate a person.** For people: a real recording, or no voice. Until then their tools speak for them (a proposal, not ruled on).
+- Same tools as the giants, opposite result. **Code can invent a creature. It cannot imitate a person.** For people: a real recording, or no voice. Until then their tools speak for them. (The rule about voices was adopted on 2026-12-27.)
 
 ## Attacks (2026-12-24)
 "Attack picks: Dozer 3, The Ring 4, The Hands 4, The Wave 2, Kettle 2, Axel 3, Spool 4. Though I think the existing sounds for Kettle around sounds not bad"

@@ -62,14 +62,14 @@ Do not edit. Return a ranked list: silent actions, sounds that arrive late, one 
 
 ## Rules (S1 to S10; full text in `references/sound-craft.md`)
 
-**Status:** S4 is rewritten from the owner's rulings in two games, and the pitch change in S5 is his. The others are proposals of 2026-12-23, not yet ruled on: follow them as defaults; a ruling in the game beats them.
+**Status:** S4 and the pitch change in S5 come from the owner's rulings in two games. The others were written by Claude and adopted by him on 2026-12-27. A ruling in the game beats them.
 
 - **S1 Every sound has a job:** confirm, warn, reward, place, or set a mood. No job, no sound.
 - **S2 Attack, body, tail.** Each layer does one job. Two layers with the same job: cut one.
 - **S3 Land on the frame.** Peak on contact. Feedback to a press starts at once.
 - **S4 As real as the game looks.** A serious game with detailed models starts from recordings, also when it has studs. A stud simulator or cartoon game starts from drawn shapes (pops, glides, plastic), with a recording only for texture. **Code may invent a creature's voice, never a person's.**
 - **S5 Budget by frequency.** Often heard: short, soft, never twice the same pitch. Rare: may be big.
-- **S6 One hero at a time.** Make room for the big hit: a breath of near silence before it is worth more than volume.
+- **S6 One hero at a time, only for rare moments** (an arrival, an ultimate, the final blow): a breath of near silence before it is worth more than volume. Never before every heavy hit, or a busy fight pumps up and down.
 - **S7 One meaning, one sound.** Danger never shares a recording with reward.
 - **S8 Works on a phone.** The body between 150 Hz and 3 kHz carries it; deep bass is a bonus.
 - **S9 Place it.** Things in the world come from where they are. Only the interface and the player's own body are flat.
