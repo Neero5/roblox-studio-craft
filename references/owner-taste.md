@@ -19,6 +19,7 @@ Read this once per session, before proposing a look or a sound. It collects what
 | T9 | **The effect must fit the rule of the skill.** He checks who aims, what a warning gives away and whether it can be built. Give a designer the real rule and the real numbers before the first drawing. | His words: "it makes the attack much more predictable"; "the effect would be hard to replicate" |
 | T10 | **What already works stays.** Ask before replacing a sound, a screen or a shape he has lived with. | From his picks: he kept the game's own sounds over a new set he had just picked |
 | T11 | **Every attack looks like itself.** A borrowed gesture is a gap, not a saving. | From his picks: five movements of one monster, each with an outline of its own, all accepted at once |
+| T12 | **Strange before bloody.** Crystal and night sky where flesh was. Frightening is welcome, gore is not the way to it. | His words: "a less-gory direction"; one game |
 
 ## Two sides of his ear and eye
 

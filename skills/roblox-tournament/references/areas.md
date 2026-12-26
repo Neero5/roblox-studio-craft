@@ -7,7 +7,7 @@
 | Sound | `../../roblox-sfx/SKILL.md` | 3 to 4 | On the video, all equally loud. Headphones, then phone |
 | Voice | `../../roblox-sfx/SKILL.md` | 4 | All characters of one designer together, then mixed with the attack |
 | Arrival, exit, big moments | all four | 4 to 6 | The whole moment without a cut |
-| Model | `../../../evidence/models/verdicts.md` | 3 to 4 | Turning, from all sides, then in the game's camera |
+| Model | `../../roblox-models/SKILL.md`, `../../../evidence/models/verdicts.md` | 3 to 4 | Turning, from all sides, then in the game's camera |
 | Screen | `../../roblox-ui-design/SKILL.md` | 2 to 4 | As a mockup at real size, on the brightest and darkest scene |
 | Logo, icon, name | `../../../references/owner-taste.md` | 4 to 6 | At the smallest size it is used in, beside its competitors |
 

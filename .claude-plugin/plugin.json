@@ -1,5 +1,5 @@
 {
   "name": "roblox-studio-craft",
-  "version": "0.10.0",
-  "description": "Roblox Studio craft skills: UI (mockup to professional, on-identity layout, look and motion), VFX (frequent vs cinematic tiers), sound effects (style from games you name, layers, measuring, pick by ear, ambience loops), game feel (one timeline per action), animation (own movement for each skill, timed to the real numbers) and design tournaments (asks what is needed, several versions, one shuffled page to pick from). Models is a placeholder for now."
+  "version": "0.11.0",
+  "description": "Roblox Studio craft skills: UI (mockup to professional, on-identity layout, look and motion), VFX (frequent vs cinematic tiers), sound effects (style from games you name, layers, measuring, pick by ear, ambience loops), game feel (one timeline per action), animation (own movement for each skill, timed to the real numbers), 3D models (creatures and buildings: body studies, parts, checks, into Roblox) and design tournaments (asks what is needed, several versions, one shuffled page to pick from)."
 }

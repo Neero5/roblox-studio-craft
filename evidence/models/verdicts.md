@@ -1,6 +1,6 @@
 # Models: verdicts
 
-There is no model skill yet (`skills/roblox-models` is a placeholder). These are the owner's words and picks from one game, December 2026, for whoever writes it. The game is unreleased, so it is not named here, and what is hidden in it is left out.
+The owner's words and picks from one game, December 2026. `skills/roblox-models` was written from them. The game is unreleased, so it is not named here, and what is hidden in it is left out.
 
 | What he saw | His words | Read as (Claude, a proposal) |
 |---|---|---|
@@ -15,5 +15,16 @@ There is no model skill yet (`skills/roblox-models` is a placeholder). These are
 | A city he played in | "maybe for later polishes, we can add more smaller things in between to break too, right now it feels somewhat empty". Of three amounts he took "Medium" | Fill between the big things, without crowding |
 | A hotel that breaks open | "I specially like the exposed beds from the hotel, that's a funny touch" | Show what was inside. A small human detail in the ruin |
 | Weight | "maybe other monsters should be slower depending on theri weight class" | Weight is part of the design, not a number added later |
+
+## The second set: five more giants, 25 and 26 December 2026
+
+| What he saw | His words | Read as (Claude, a proposal) |
+|---|---|---|
+| Twelve finished rough bodies at once: a ladder, a staircase, a rook among them. All had clear outlines | "Lmao, look at the direction it took". He took none of the twelve | An outline alone is not a creature (F1). Show the first four, not the first twelve |
+| Bodies with posture, limbs and something inside, on the real street | "stays as it is", for four of the five | Accepted: a mass that hangs by too many arms, a floating thing of splinters, legs so tall that the body is out of sight, a hooded thing that peeks |
+| One of them, on what it should be | "a force that floats to get into that astral feel" | Not every giant needs a body of flesh |
+| A mouth full of flesh inside an innocent shape | "I wanna try and see if a less-gory direction [...] could work". Then "Finish the mix". He chose crystal teeth with night sky between them | Strange and beautiful inside beats gore. Again a mix won |
+| How a giant should lose whose body is above the picture, so that only its legs are seen | "I'd rather all it's limbs still being attached on the top but simply going limp, this way we don't break the massive giant at the top illusion" | What stays hidden is part of the design. No state may give it away |
+| Three body colours that are close to colours with a meaning (healing, another giant) | "green included", "orange included", "violet included" | He may overrule the colour plan for a body. Whether the attacks may share the colour is a new question |
 
 **Learned while building:** turn the grey model under the real game camera before drawing it. From above, a crest hides an eye and a ring hides its legs.

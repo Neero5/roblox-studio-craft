@@ -26,5 +26,10 @@ One version of each, made by one session without a competition. He saw every one
 
 **Not known:** none of it has been played in a round. It is one monster without arms and legs. Nothing here says how a walking character should move.
 
+## Movements of five new giants, 26 December 2026
+A tournament with several versions of each movement. What he refused, in his words:
+- "I don't like how it's arms bend sharply inwards, it bends way too much", about a giant with many long arms. The other session set a limit after that: shoulder and elbow together under about 150 degrees.
+- "just straight up makes it float for some reason", about one that hangs from the houses. **Read as (Claude):** nothing rises or hangs without a cause that can be seen.
+
 ## Earlier (2026-12-23 and 24)
 Walks, idles and attacks of four giants were accepted as shown, by eye. What he said about movement then is in `evidence/models/verdicts.md` (weight, shape before movement) and `evidence/vfx/verdicts.md` (a mark comes with the blow and stays).

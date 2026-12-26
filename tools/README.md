@@ -54,3 +54,11 @@ For sounds alone, `sfx.py page` makes one single file. This one is for everythin
 python -I tools/check_moves.py moves.json [name ...] [--turn 60] [--rig other.json]
 ```
 Checks movement files (format: `skills/roblox-animation/references/movement-files.md`). WRONG has to be repaired, a note has to be looked at. It cannot say whether a movement looks right.
+
+# check_model.py
+
+```
+python -I tools/check_model.py model.glb [--parts] [--no-studs] [--budget 60000]
+python -I tools/check_model.py model.glb --to-roblox out.glb
+```
+Reads a `.glb` without Blender: size, triangles for each part, names, bones, painted colours, texture coordinates, open edges, mirrored parts. WRONG has to be repaired, a note has to be answered. `--to-roblox` moves the painted colours to the scale Roblox expects and refuses to do it twice. It knows only its own marks: a file that another tool has converted looks untouched to it.
