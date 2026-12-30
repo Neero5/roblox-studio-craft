@@ -5,7 +5,7 @@ evidence: []
 ---
 # Profile: horror (UNVERIFIED DRAFT)
 
-**Status: draft. No clip evidence. No owner ruling. Every number below is a starting guess.** Use it only when the game's project profile names this genre, tell the owner it is a draft, and prefer the owner's answers over any row here. Replace it by following `_how-to-add-a-profile.md`.
+**Status: draft. No clip evidence. Every number below is a starting guess.** One verdict exists, for toy horror and not for serious horror: he picked a retro pixel and VHS look for the dangerous floors of a stud game because it "contrasts well with the main lobby" (`evidence/ui/verdicts-2026-12-30.md`). There the screens opened in three hard steps instead of a fade, and a warning always had words and an icon beside the colour. Use it only when the game's project profile names this genre, tell the owner it is a draft, and prefer the owner's answers over any row here. Replace it by following `_how-to-add-a-profile.md`.
 
 Dread, restraint, darkness: survival and story horror. The UI should feel quiet and slightly uneasy, never playful. Closest evidenced profile: `premium.md`; start from it and apply the differences below.
 

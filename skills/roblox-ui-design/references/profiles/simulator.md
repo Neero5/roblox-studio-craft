@@ -17,6 +17,8 @@ What that means for the numbers:
 - Order, in-place change and still anchors are proved on the clips rated 4 or more (07, 04, 02, 03) and carry over through the core rules. Their calm (no overshoot, no idle) is noted below as the safe direction when in doubt.
 - This profile needs a simulator clip the owner rates 4 or more. Until then, show the owner frames early and record the verdicts as evidence.
 
+**Newer, and stronger than the clips: his verdicts on screens of his own stud game** (December 2026, `evidence/ui/verdicts-2026-12-30.md`, turned into steps in `../owner-picks.md`). What won there: a bold splash look with real stud tiles, solid icons with lit and shaded sides, the big valuable things as one hero object with the facts beside it, windows that drop in without any bounce. What lost: the neon dashboard look, grids full of text, flat icons, flat banners. Where a row below disagrees with that, follow his verdict.
+
 Source column: an evidence id with "low-rated clip" where it applies, "core Rn" or "core In" (the adopted rule sets the bound), "worked example" (one game's shipped values, not a simulator), or "guess".
 
 ## Identity first (core I1, I2)

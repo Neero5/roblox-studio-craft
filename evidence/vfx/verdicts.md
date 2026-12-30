@@ -113,3 +113,48 @@ Read as (Claude): with a picked style, one good version is enough. And a list of
 | X16 | **The mark belongs to the blow.** A print, crack or burn appears in the contact frame, not after it, and never moves, turns or slides afterwards. | His two corrections above |
 | X17 | **Move the world, not only the light.** For the biggest moments the street, houses and lamps react (fold, jump, go dark, stand up again). | The winners of arrival, exit and burrow |
 | X18 | **A warning shows danger, not the plan.** It says where to run from, and does not give away earlier than the rule of the skill where the attack will end. | "much more predictable" |
+
+# A third game: a stud horror collecting game (December 2026)
+
+Unreleased, not named here. Read on 2026-12-30 out of the game's decision log. His words are quoted; "read as" is Claude's.
+
+## Twelfth ruling: rare versions of an object
+- On a coloured outline as the sign of a rare version: it "could have an actual texture change and not just extra outline". Four new looks, each changing the whole surface: **"All four A"**, and once built: "All look right".
+- What the four have in common: the pattern is made from the object's own colours, light stays lighter than dark so the shape still reads, each has its own pattern **and** its own way of moving, so they are told apart without colour.
+- "Relics with the Neon mutation currently is see through." A glowing surface must stay solid.
+- "When I get a neon locker it is hard coded to be the standard version when put back". The rare look has to survive every state: carried, stored, dropped, shown, seen by others.
+
+## Thirteenth ruling: a reveal
+- He wrote the order himself: "first showing the relic out of the chest shadowed, so its only a dark outline", then the size is told and the shadow grows to that size, then the rare look bursts, "and only then, when all things are applied does it reveal".
+- "I want the chest to appear physically around you as they open and pop."
+- "polish the pop up text for the weight and mutation reveal, they look pretty flat currently and not exciting"
+- For the short loop, seen every half minute, the same reveal "without the direct zoom and cutscene, only the effects". Agrees with X1.
+
+## Fourteenth ruling: a danger area
+- A friend who played: the box "looks ugly and unpolished", and "a weird random square spawns out of nowhere that acts as an obstacle".
+- Picked "Look A, searchlight": the edge on the floor is the real edge of what the monster sees, cut off by walls. The obstacle became a thing of the place, with a warning before it drops.
+
+## Fifteenth ruling: the place
+- Extras should make it "feel like it has just been worked in yet long abandoned".
+- "make a few more props for the map to make it feel less empty"
+- High detail means "just little realistic touches here and there". Low detail never takes away what a player needs to survive.
+- Carried things: "the arms should stay still and not play your character's animation along with it".
+
+## Lessons from the build (measured by the sessions, not his words)
+- A coloured light needs about 1.7 to 2.9 times the brightness of a white one to light a floor equally, and a strong one washes out pale walls.
+- `SurfaceAppearance` maps could not be changed while the game ran: the versions were prepared in edit mode and cloned.
+- Moving surfaces ran on the nearest six objects within 60 studs; the rest stood still. Nobody missed them.
+
+## From the giants game, the same month
+- A boss arrival that had been picked on a page came into the game with stand-in parts: "they lack in detail, and I mean by a lot. It's nowhere near how it looks on the pages I've seen them". **Put the game beside the picked page before saying it is built.**
+- "Dozer's basic attack needs the red foreshadowing box as well, just like the other 3". Whatever one attack warns with, all do.
+- A ghost hand that was a copy of the monster's own: "the current one are the same hands as the monster itself and it looks weird". A spirit needs its own shape or matter.
+
+## X20 to X24 (proposed by Claude 2026-12-30; for the owner's ruling)
+| # | Proposed rule | Evidence |
+|---|---|---|
+| X20 | **A rare version changes the surface,** pattern and movement, not only an outline or a tint. | Twelfth ruling |
+| X21 | **A look survives every state** of the thing: carried, stored, dropped, shown, seen by others. | Twelfth ruling |
+| X22 | **A reveal tells one fact at a time and the thing itself last:** outline, size, rarity, then the object. | Thirteenth ruling |
+| X23 | **A danger area is the real area.** Its edge is computed from what can really hit or see you, and walls cut it. | Fourteenth ruling; T9 |
+| X24 | **What was picked is what is built.** The game beside the picked page, from the same camera, every difference listed. | The arrival above |
