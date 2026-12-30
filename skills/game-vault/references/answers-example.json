@@ -1,0 +1,36 @@
+{
+  "name": "Lantern Post",
+  "one_line": "Two players run a night post office for ghosts and deliver letters before the lanterns burn out.",
+  "words": "its like a post office but for ghosts, you and a friend sort letters at night and run them out before the lantern dies. overcooked but spooky cozy. no combat pls, and not another tycoon",
+  "engine": "Roblox",
+  "path": "C:/Users/me/My Drive/Lantern Post",
+  "storage": "Google Drive",
+  "code_path": "C:/dev/lantern-post",
+  "decides": "looks_and_rules",
+  "mode": "solo",
+  "look": {"text": "Spooky but cosy, at night, lit by lanterns.", "said": true},
+  "loop": {"steps": ["Sort the night's letters by the marks on them", "Pick a route the lantern can last", "Deliver, and learn what the ghost wants", "Spend the thanks on a better post office"], "said": false},
+  "pillars": [
+    {"name": "The lantern is the clock", "means": "Time pressure is a light you carry, not a number", "test": "With the HUD off, do you still know how long you have?", "said": false},
+    {"name": "Better together", "means": "Sorting and running need each other", "test": "Does it get funnier with a second player?", "said": false},
+    {"name": "Nobody fights", "means": "Trouble is outrun, calmed or tricked", "test": "Could you solve it without hurting anything?", "said": true}
+  ],
+  "content_types": [
+    {"folder": "Ghosts", "one": "Ghost", "about": "Who gets letters", "sections": ["What it wants", "How you notice it", "What goes wrong if you are late", "What it changes on the route"]},
+    {"folder": "Routes", "one": "Route", "about": "Where letters go", "sections": ["The landmark", "The shortcut and its risk", "What the lantern has to survive"]}
+  ],
+  "references": [
+    {"name": "Overcooked", "take": "Two people shouting at each other and laughing", "leave": "", "seen": "the user's description", "said": true}
+  ],
+  "liked": [{"what": "Cosy and spooky at once", "words": "spooky cozy"}],
+  "refused": [{"what": "Combat", "words": "no combat pls"}, {"what": "A tycoon", "words": "not another tycoon"}],
+  "decisions": [
+    {"title": "There Is No Combat", "summary": "Nothing in the game is fought", "decision": "Trouble is outrun, calmed or tricked. Nothing has health.", "why": "The user does not want it. No reason given.", "rejected": "", "consequences": "Every ghost needs a problem that is not a fight.", "source": "\"no combat pls\""}
+  ],
+  "questions": [
+    {"area": "Core loop", "question": "What happens when the lantern goes out?", "options": "A: the letter is lost and you walk back in the dark (recommended: tense, nobody is thrown out). B: the night ends.", "blocks": "[[Core Loop]]"}
+  ],
+  "next": ["Answer Q-001", "Grey-box one route with one ghost and a lantern that burns down"],
+  "knowledge": [],
+  "roles": []
+}

@@ -1,6 +1,6 @@
 # roblox-studio-craft: working rules
 
-This repo is a Claude Code plugin (skills for Roblox game making, UI, VFX, sound effects, game feel, animation, 3D models and design tournaments). It is for Roblox games in general: nothing game-specific goes in `skills/` except as a clearly labelled example.
+This repo is a Claude Code plugin (skills for setting up a game's vault, Roblox game making, UI, VFX, sound effects, game feel, animation, 3D models and design tournaments). It is for Roblox games in general: nothing game-specific goes in `skills/` except as a clearly labelled example.
 
 - **The owner's taste decides.** Claude proposes rules, ratings and verdicts; the owner adopts, changes or refuses. Record every verdict in `evidence/<area>/` (the owner's words quoted, never an invented reason). A rule enters `skills/` only once adopted.
 - **`references/owner-taste.md` is the owner's taste across all games,** read by every skill. Each line says whether he said it or whether it was read out of his picks. When he contradicts a line, change the line the same day.

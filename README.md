@@ -13,7 +13,7 @@ In Claude Code:
 Update later with `/plugin marketplace update roblox-studio-craft`.
 
 ## Call a skill by its full name
-Plugin skills are namespaced: `/roblox-studio-craft:roblox-game-making`, `/roblox-studio-craft:roblox-ui-design`, `/roblox-studio-craft:roblox-vfx`, `/roblox-studio-craft:roblox-sfx`, `/roblox-studio-craft:roblox-game-feel`, `/roblox-studio-craft:roblox-animation`, `/roblox-studio-craft:roblox-models` and `/roblox-studio-craft:roblox-tournament`. Start a request with one of these to load the skill for certain.
+Plugin skills are namespaced: `/roblox-studio-craft:game-vault`, `/roblox-studio-craft:roblox-game-making`, `/roblox-studio-craft:roblox-ui-design`, `/roblox-studio-craft:roblox-vfx`, `/roblox-studio-craft:roblox-sfx`, `/roblox-studio-craft:roblox-game-feel`, `/roblox-studio-craft:roblox-animation`, `/roblox-studio-craft:roblox-models` and `/roblox-studio-craft:roblox-tournament`. Start a request with one of these to load the skill for certain.
 
 ## Optional: SyphoDev's VFX tools
 The VFX skill can use the simulator, textures and Blender scripts from https://github.com/SyphoDev-yt/roblox-ai-skills (free licence; credit SyphoDev). Clone it anywhere and put its path in the game's profile ("External VFX tools"). Do NOT run its `install.sh` as is: it installs unnamespaced `roblox-vfx` and `roblox-ui` skills that would compete with ours. If you install it, delete those two folders from `~/.claude/skills` afterwards.
@@ -25,6 +25,7 @@ The VFX skill can use the simulator, textures and Blender scripts from https://g
 Copy `templates/project-profile.md` into the game's repo (for example `docs/ui-profile.md`), pick a genre profile and fill in the theme vocabulary. The skill reads it first.
 
 ## Layout
+- `skills/game-vault/` asks a few questions, then creates an Obsidian vault for a new game: `scripts/create_vault.py` builds it from an answers file, `assets/` holds the notes and the vault's own tools
 - `skills/roblox-game-making/` the whole game: identity, loop, fun, kits and enemies, economy, first minutes, balance, playtests, what the owner refused; rules G1 to G12 (adopted)
 - `skills/roblox-ui-design/` the skill: `SKILL.md` (mockup to UI, build, audit) + `references/` (layout craft, core rules, the owner's picks and refusals with rules U1 to U8 (adopted), genre profiles, Roblox recipes, the opt-in full review loop)
 - `skills/roblox-vfx/` the VFX skill: `SKILL.md` (design, build, audit an effect) + `references/` (rules X1 to X24 (adopted), the owner's picks, frequent and rare tiers, Roblox VFX recipes)
