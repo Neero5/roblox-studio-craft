@@ -7,7 +7,7 @@ description: "Roblox game making, the cornerstone skill: use when starting, plan
 Goal: a game people want to play again, made in an order that shows early whether it is fun. This skill owns **what** gets made, **in which order** and **how you know it is good**. The sibling skills own how each part looks, sounds and moves.
 
 **Where it comes from:** about 680 decisions the owner took in three games: a stud horror collecting game, a round-based game of giants against soldiers, an open world RPG. Quotes: `../../evidence/game-making/verdicts.md`.
-**Status:** G1 to G12 were written by Claude out of those decisions on 2026-12-30 and **wait for the owner's ruling.** Use them as advice and name the id. In the references, **[W]** is his word, **[P]** read out of his picks, **[C]** Claude's working-out.
+**Status:** G1 to G12 were written by Claude out of those decisions and adopted by the owner on 2026-12-30 ("All the new rules sound good to me"). The numbers in the references are still starting points. A ruling in the game you work on beats them. In the references, **[W]** is his word, **[P]** read out of his picks, **[C]** Claude's working-out.
 
 ## Cost rules (always)
 - Light by default. No subagents unless he asks. A question about one system gets an answer about that system, not a new plan for the game.
@@ -41,7 +41,7 @@ Do not go on while the gate is open. Details and what to hand over: `references/
 | 6 | **Keeping:** progression, economy, first minutes, prices | Simulated, then he signs the table |
 | 7 | **Friends play,** then one big polish pass | The list of stand-ins is empty |
 
-## Rules (proposed)
+## Rules (adopted)
 - **G1 Identity first.** One sentence that could not describe fifty other games. Names, rewards and looks follow from it.
 - **G2 Proven mechanic, fresh characters.** Take a system people already enjoy. Spend the originality on who you play, what you meet and where.
 - **G3 Playable before perfect.** The next question about fun is answered by playing plain boxes, not by another page of design.

@@ -150,7 +150,7 @@ Unreleased, not named here. Read on 2026-12-30 out of the game's decision log. H
 - "Dozer's basic attack needs the red foreshadowing box as well, just like the other 3". Whatever one attack warns with, all do.
 - A ghost hand that was a copy of the monster's own: "the current one are the same hands as the monster itself and it looks weird". A spirit needs its own shape or matter.
 
-## X20 to X24 (proposed by Claude 2026-12-30; for the owner's ruling)
+## X20 to X24 (proposed by Claude 2026-12-30, adopted by the owner the same day: "All the new rules sound good to me")
 | # | Proposed rule | Evidence |
 |---|---|---|
 | X20 | **A rare version changes the surface,** pattern and movement, not only an outline or a tint. | Twelfth ruling |

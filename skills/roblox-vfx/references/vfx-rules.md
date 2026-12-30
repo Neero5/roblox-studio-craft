@@ -92,8 +92,14 @@ Written with the owner's yes to adding it. The case behind it is Claude's own mi
 
 - **X19 Nothing harmless wears the colour of danger.** If a red area on the ground means "leave", then no puddle, glow, light or trail that does nothing may look like it, at any time of day. Light changes colours: a magenta puddle came out red at dusk and read as a warning area. Check: put the warning and every leftover of the effect into one picture, in the reddest light the game has. Would you run from the wrong one? Move the harmless one away in hue, make it darker, or give the warning an edge that nothing else has.
 
-## X20 to X24 (proposed 2026-12-30, not adopted)
-From his verdicts on a stud horror game (`evidence/vfx/verdicts.md`, twelfth to fifteenth ruling). Text and how to build each: `owner-picks.md`. Use them as advice, and say so; they become rules when he says yes.
+## X20 to X24 (adopted 2026-12-30)
+From his verdicts on a stud horror game (`evidence/vfx/verdicts.md`, twelfth to fifteenth ruling). How to build each: `owner-picks.md`.
+
+- **X20 A rare version changes the surface,** pattern and movement, not only an outline or a tint. Check: in greyscale, is each rarity still a different thing?
+- **X21 A look survives every state** of the thing: carried, stored, dropped, shown, seen by others. Check: walk it through all of them, and rejoin.
+- **X22 A reveal tells one fact at a time, the thing itself last:** outline, size, rarity, then the object. Check: pause at each beat and say what the player knows.
+- **X23 A danger area is the real area.** Its edge is computed from what can really hit or see you, and walls cut it. Check: stand one step inside and one step outside.
+- **X24 What was picked is what is built.** Check: the game beside the picked page, same camera, every difference listed.
 
 ## Anti-slop checklist for VFX
 

@@ -2,7 +2,7 @@
 
 Read this in Mode A, before the brief. It is what he said or chose in three finished rounds of UI work, turned into things to do. Evidence with his quotes: `../../../evidence/ui/verdicts-2026-12-30.md` and `verdicts-2026-12-24.md`. A ruling in the game you work on beats everything here.
 
-**[W]** his words. **[P]** read out of his picks. **[C]** Claude's working-out or a number from one game: a start, not a rule. **U1 to U8 are proposed and wait for his ruling;** say so if you rely on one.
+**[W]** his words. **[P]** read out of his picks. **[C]** Claude's working-out or a number from one game: a start, not a rule. **U1 to U8 are adopted** (2026-12-30); their Check column is Claude's working-out.
 
 ## Refused, so do not offer it again
 | Refused | Do instead |
@@ -24,7 +24,7 @@ Read this in Mode A, before the brief. It is what he said or chose in three fini
 - "Rough" is a verdict on finish, not on the direction. Keep the layout and redo the surfaces, icons and spacing.
 - When he refuses the same thing twice, write a numbered check into the game's profile so that no later session offers it a third time. [C]
 
-## Proposed rules
+## Rules U1 to U8 (adopted 2026-12-30)
 | # | Rule | Check | From |
 |---|---|---|---|
 | U1 | **Two places, two looks, on purpose.** A safe place and a dangerous one may differ in material, type and motion, if the contrast is the point. Each has one identity (I1), and both share the icon family and the colour meanings. | Put both captures side by side: does the difference say "you are somewhere else now"? | [W] retro below "contrasts well with the main lobby" |

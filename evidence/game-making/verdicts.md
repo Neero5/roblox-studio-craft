@@ -77,5 +77,5 @@ Read on 2026-12-30 out of the decision logs of three unreleased games, about 680
 | C | "you hit 200k with just 2 or 3 prompts. This seems unoptimized." | Read little, on purpose |
 | C | "We'll only worry about mobile and other devices after v1 is fully done." | |
 
-## G1 to G12 (proposed by Claude 2026-12-30; for the owner's ruling)
-The text is in `skills/roblox-game-making/SKILL.md`. Until he rules on them they are advice.
+## G1 to G12 (proposed by Claude 2026-12-30, adopted by the owner the same day: "All the new rules sound good to me")
+The text is in `skills/roblox-game-making/SKILL.md`. He adopted all 25 new rules (G, U and X20 to X24) at once and commented on none of them singly.

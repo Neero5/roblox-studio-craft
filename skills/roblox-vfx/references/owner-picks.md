@@ -2,7 +2,7 @@
 
 Read this in Mode A for a rare version of an object, a reveal, a danger area or the mood of a place. Evidence with his quotes: `../../../evidence/vfx/verdicts.md`, rulings 9 to 15. A ruling in the game you work on beats everything here.
 
-**[W]** his words. **[P]** read out of his picks. **[C]** Claude's working-out or one game's numbers: a start, not a rule. **X20 to X24 are proposed and wait for his ruling;** say so if you rely on one.
+**[W]** his words. **[P]** read out of his picks. **[C]** Claude's working-out or one game's numbers: a start, not a rule. **X20 to X24 are adopted** (2026-12-30).
 
 | Refused | Picked instead |
 |---|---|

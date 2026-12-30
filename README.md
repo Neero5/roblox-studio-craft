@@ -25,9 +25,9 @@ The VFX skill can use the simulator, textures and Blender scripts from https://g
 Copy `templates/project-profile.md` into the game's repo (for example `docs/ui-profile.md`), pick a genre profile and fill in the theme vocabulary. The skill reads it first.
 
 ## Layout
-- `skills/roblox-game-making/` the whole game: identity, loop, fun, kits and enemies, economy, first minutes, balance, playtests, what the owner refused; rules G1 to G12 (proposed)
-- `skills/roblox-ui-design/` the skill: `SKILL.md` (mockup to UI, build, audit) + `references/` (layout craft, core rules, the owner's picks and refusals with U1 to U8 (proposed), genre profiles, Roblox recipes, the opt-in full review loop)
-- `skills/roblox-vfx/` the VFX skill: `SKILL.md` (design, build, audit an effect) + `references/` (rules X1 to X19, the owner's picks with X20 to X24 (proposed), frequent and rare tiers, Roblox VFX recipes)
+- `skills/roblox-game-making/` the whole game: identity, loop, fun, kits and enemies, economy, first minutes, balance, playtests, what the owner refused; rules G1 to G12 (adopted)
+- `skills/roblox-ui-design/` the skill: `SKILL.md` (mockup to UI, build, audit) + `references/` (layout craft, core rules, the owner's picks and refusals with rules U1 to U8 (adopted), genre profiles, Roblox recipes, the opt-in full review loop)
+- `skills/roblox-vfx/` the VFX skill: `SKILL.md` (design, build, audit an effect) + `references/` (rules X1 to X24 (adopted), the owner's picks, frequent and rare tiers, Roblox VFX recipes)
 - `skills/roblox-sfx/` sound effects: one moment, a whole set, or an audit; style first (measured from games that sound right), rules S1 to S10 (adopted)
 - `skills/roblox-game-feel/` one timeline per action; rules J1 to J8 (adopted)
 - `skills/roblox-animation/` body movement: what really plays, make one, build it in; rules M1 to M9 (adopted)
